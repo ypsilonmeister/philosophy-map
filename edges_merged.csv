@@ -90,3 +90,164 @@ DOGEN,SHOBOGENZO,著述,道元の主著,手動,1231,推定,Dōgen's masterwork.
 NISHIDA_KITARO,ZETTAI_MU,提唱,論文「場所」で絶対無の哲学を提示した,手動,1926,推定,Nishida presented the philosophy of absolute nothingness in his essay 'Place'.
 DOGEN,NISHIDA_KITARO,影響,西田哲学は禅の経験と道元の思想を重要な土台とした,手動,1926,推定,Nishida's philosophy took Zen experience and Dōgen's thought as an important foundation.
 SUNYATA,ZETTAI_MU,影響,空の思想は大乗仏教の東伝を経て、西田の絶対無の遠い源流になった,手動,1926,推定,"Through the eastward transmission of Mahayana Buddhism, emptiness became a distant source of Nishida's absolute nothingness."
+PROTAGORAS,SOPHISTS,帰属,代表的ソフィスト（プラトン『プロタゴラス』）,W-457,-450,推定,A leading sophist (Plato's Protagoras).
+GORGIAS,SOPHISTS,帰属,代表的ソフィスト（プラトン『ゴルギアス』）,W-457,-450,推定,A leading sophist (Plato's Gorgias).
+PARMENIDES,GORGIAS,批判,ゴルギアスは『非有について』でパルメニデスの「有」の論証を逆手に取り、批判・パロディ化した,W-457,-440,推定,"In On Non-Being, Gorgias turned Parmenides' argument for being against itself, in critique and parody."
+HERACLITUS,PROTAGORAS,影響,プラトン『テアイテトス』で、プロタゴラスの「人間は万物の尺度」はヘラクレイトスの万物流転説と結びつけて論じられる,W-457,-440,推定,"In Plato's Theaetetus, Protagoras's 'man is the measure' is discussed in connection with Heraclitus's doctrine of flux."
+SOPHISTS,SOCRATES,対立,ソフィストの相対主義・弁論術に対し、ソクラテスは普遍的定義と無知の自覚を対置した,W-457,-430,推定,"Against the sophists' relativism and rhetoric, Socrates set universal definition and the awareness of ignorance."
+PLATO,SOPHISTS,批判,プラトンは『ゴルギアス』『ソフィスト』等でソフィストの営みを批判した,W-457,-385,推定,"Plato criticized the sophists' enterprise in the Gorgias, the Sophist, and elsewhere."
+DEMOCRITUS,ATOMISM,提唱,デモクリトスはレウキッポスに発する原子論を体系化した,W-457,-430,推定,Democritus systematized the atomism that began with Leucippus.
+PARMENIDES,ATOMISM,影響,エレア派の「無から有は生じない」という要請に応えつつ運動を説明するため、不変の原子と空虚が構想された（アリストテレス『生成消滅論』）,W-457,-430,推定,"Unchanging atoms and the void were conceived to explain motion while meeting the Eleatic demand that nothing comes from nothing (Aristotle, On Generation and Corruption)."
+ATOMISM,EPICURUS,影響,エピクロスはデモクリトスの原子論を継承しつつ、決定論を避けるため「逸れ（クリナメン）」を導入した（ディオゲネス・ラエルティオス）,W-457,-307,推定,Epicurus inherited Democritus's atomism while introducing the 'swerve' (clinamen) to avoid determinism (Diogenes Laertius).
+EPICURUS,LUCRETIUS,影響,『事物の本性について』はエピクロスの教えを称揚・継承する目的で書かれた旨が本文に明示されている,W-457,-55,推定,On the Nature of Things states in its own text that it was written to praise and carry on Epicurus's teaching.
+LUCRETIUS,EPICUREANISM,帰属,ローマ期エピクロス派の代表的継承者,W-457,-55,推定,The representative Roman heir of Epicureanism.
+SOCRATES,ANTISTHENES,師弟,アンティステネスはソクラテスの弟子（ディオゲネス・ラエルティオス第6巻）,W-457,-410,推定,"Antisthenes was Socrates' pupil (Diogenes Laertius, Book 6)."
+ANTISTHENES,CYNICISM,提唱,キュニコス派の創始者・先駆者と位置づけられる,W-457,-400,推定,Regarded as the founder and forerunner of the Cynics.
+ANTISTHENES,DIOGENES_OF_SINOPE,師弟,ディオゲネスはアテナイでアンティステネスに師事したとされる（ディオゲネス・ラエルティオス第6巻）,W-457,-370,推定,"Diogenes is said to have studied under Antisthenes at Athens (Diogenes Laertius, Book 6)."
+DIOGENES_OF_SINOPE,CYNICISM,帰属,キュニコス派の最も象徴的な実践者,W-457,-360,推定,The most emblematic practitioner of the Cynics.
+CYNICISM,STOICISM,系譜,ゼノンがキュニコス派のクラテスに学んだことから、ストア派はキュニコス派の倫理的厳格さを継承した,W-457,-301,推定,"Because Zeno studied under the Cynic Crates, Stoicism inherited the Cynics' ethical rigor."
+SOPHISTS,SKEPTICISM,系譜,感覚の相対性への着目が後の古代懐疑主義の系譜へ連なる,W-457,-320,推定,Attention to the relativity of sensation runs on into the lineage of ancient skepticism.
+SENECA,STOICISM,帰属,帝政ローマ期（後期）ストア派の代表者,W-457,40,推定,A representative of the (later) Stoicism of imperial Rome.
+MARCUS_AURELIUS,STOICISM,帰属,後期ストア派を代表する哲学者,W-457,170,確定,The philosopher representing later Stoicism.
+ARISTOTLE,BOETHIUS,影響,ボエティウスはアリストテレス『範疇論』『命題論』をラテン語訳・注解する意図を著作中で明示した,W-457,510,推定,Boethius states in his writings his intention to translate and comment on Aristotle's Categories and De Interpretatione in Latin.
+BOETHIUS,CONSOLATION_OF_PHILOSOPHY,著述,死刑前の獄中作,W-457,524,確定,Written in prison before his execution.
+BOETHIUS,PROBLEM_OF_UNIVERSALS,提唱,ポルピュリオス『イサゴゲ』のラテン語訳・注解において、普遍の実在をめぐる問いを中世西欧へ提示した,W-457,510,推定,"In his Latin translation and commentary on Porphyry's Isagoge, he presented the question of the reality of universals to the medieval West."
+AUGUSTINE,ANSELM,影響,アンセルムスは『モノロギオン』序文等で、アウグスティヌスの教説との完全な一致・依拠を明示した,W-457,1076,確定,"In the preface to the Monologion and elsewhere, Anselm explicitly states his complete agreement with and reliance on Augustine's teaching."
+ANSELM,SCHOLASTICISM,帰属,初期スコラ学の父・代表者,W-457,1080,推定,Father and representative of early Scholasticism.
+ARISTOTLE,AL_FARABI,影響,アル＝ファーラービーは『アリストテレスの哲学』等で、その継承・注解を明示した,W-457,920,推定,Al-Farabi made his inheritance of and commentary on Aristotle explicit in works such as The Philosophy of Aristotle.
+AL_FARABI,AVICENNA,影響,イブン・スィーナーは自伝で、ファーラービーの『形而上学の目的』を読んで初めてアリストテレス『形而上学』を理解できたと証言した,W-457,1000,推定,"In his autobiography, Avicenna testifies that only after reading al-Farabi's Aims of the Metaphysics could he understand Aristotle's Metaphysics."
+METAPHYSICS,AVICENNA,影響,『治癒の書』の形而上学はアリストテレス『形而上学』の体系的再構築,W-457,1020,確定,The metaphysics of The Book of Healing is a systematic reconstruction of Aristotle's Metaphysics.
+AL_GHAZALI,AVICENNA,批判,ガザーリーは『哲学者の自己矛盾』でファーラービーとイブン・スィーナーの20命題を名指しで批判した（提案は逆向きだったため、根拠の主語に合わせて修正。RECONCILIATION §2）,W-457,1095,確定,"In The Incoherence of the Philosophers, al-Ghazali criticized twenty theses of al-Farabi and Avicenna by name (the proposal had the direction reversed; corrected to match the basis, RECONCILIATION §2)."
+AVERROES,AL_GHAZALI,批判,イブン・ルシュドは『矛盾の矛盾』でガザーリーの哲学批判に逐一反論した（提案は逆向きだったため、根拠の主語に合わせて修正。RECONCILIATION §2）,W-457,1180,確定,"In The Incoherence of the Incoherence, Averroes rebutted al-Ghazali's critique of philosophy point by point (the proposal had the direction reversed; corrected to match the basis, RECONCILIATION §2)."
+METAPHYSICS,AVERROES,影響,イブン・ルシュドの『アリストテレス大注解』は『形而上学』の逐語注解,W-457,1185,確定,Averroes' Long Commentary is a word-by-word commentary on the Metaphysics.
+AVERROES,AQUINAS,影響,アクィナスは『神学大全』『対異教徒大全』等で「注解者（アヴェロエス）」として多数引用・参照した（一部批判しつつ受容）,W-457,1265,推定,"Aquinas cites and refers to 'the Commentator (Averroes)' extensively in the Summa Theologica, the Summa contra Gentiles, and elsewhere, receiving him while also criticizing him in part."
+AVICENNA,AQUINAS,影響,アクィナスの「存在と本質の区別」はアヴィセンナから決定的な影響を受けた（『存在者と本質について』で明示的に引用）,W-457,1255,推定,"Aquinas's distinction of existence and essence was decisively influenced by Avicenna, whom he cites explicitly in On Being and Essence."
+MAIMONIDES,AQUINAS,影響,アクィナスは『神学大全』等で「ラビ・モーゼス（マイモニデス）」を、信仰と理性の調和や神の属性論で明示的に引用した,W-457,1265,推定,"In the Summa Theologica and elsewhere, Aquinas explicitly cites 'Rabbi Moses (Maimonides)' on the harmony of faith and reason and on the divine attributes."
+ABELARD,PROBLEM_OF_UNIVERSALS,批判,アベラールは極端な実在論と素朴な唯名論の双方を論理学著作で批判し、概念論的解決を提示した,W-457,1120,確定,"In his logical writings, Abelard criticized both extreme realism and naive nominalism and offered a conceptualist solution."
+ABELARD,SCHOLASTICISM,帰属,初期スコラ学の方法論の確立者,W-457,1120,推定,Establisher of the methodology of early Scholasticism.
+WILLIAM_OF_OCKHAM,OCKHAMS_RAZOR,提唱,思考節約の原理の代表的提唱者,W-457,1323,推定,The representative proponent of the principle of economy in thought.
+WILLIAM_OF_OCKHAM,PROBLEM_OF_UNIVERSALS,批判,実在論（スコトゥスやトマス派の普遍実在論）を批判し、徹底した唯名論へ導いた,W-457,1323,推定,He criticized realism (the realism about universals of Scotus and the Thomists) and led the debate to a thoroughgoing nominalism.
+WILLIAM_OF_OCKHAM,SCHOLASTICISM,帰属,後期スコラ学の主要人物であり、同時にその内部からの批判・解体者,W-457,1323,推定,A major figure of later Scholasticism and at once its critic and dismantler from within.
+KANT,FICHTE,影響,フィヒテはヴァイスフーン宛書簡に、『実践理性批判』読後の自由・義務観の転換を記した（第一批判とは混同しない）,W-458,1790,確定,"In a letter to Weisshuhn, Fichte recorded the transformation of his views of freedom and duty after reading the Critique of Practical Reason (not to be confused with the first Critique)."
+SCHELLING,GERMAN_IDEALISM,帰属,ドイツ観念論の代表者。年は『哲学の原理としての自我について』刊行を標識とする,W-458,1795,推定,A representative of German idealism; the year marks the publication of On the I as Principle of Philosophy.
+FICHTE_GRUNDLAGE,GERMAN_IDEALISM,帰属,イェーナ期知識学の体系的著作。初出年を標識とする,W-458,1794,確定,The systematic work of the Jena Wissenschaftslehre; the year is that of its first installment.
+SCHELLING_SYSTEM,GERMAN_IDEALISM,帰属,ドイツ観念論の体系的著作。初刊年,W-458,1800,確定,A systematic work of German idealism; year of first publication.
+HEGEL,HEGEL_DIFFERENZ,著述,初期ヘーゲルの著作。刊行年,W-458,1801,確定,An early work of Hegel; year of publication.
+FICHTE,FICHTE_GRUNDLAGE,著述,分冊の初出年,W-458,1794,確定,Year of the first installment.
+SCHELLING,SCHELLING_SYSTEM,著述,初刊年,W-458,1800,確定,Year of first publication.
+HEGEL_DIFFERENZ,FICHTE,批判,『差異』第2章で、フィヒテの体系が主客の対立を知性の内部へ移したにとどまると批判した,W-458,1801,確定,Chapter 2 of the Difference essay criticizes Fichte's system for merely relocating the opposition of subject and object inside intelligence.
+FREGE,WITTGENSTEIN,影響,『論理哲学論考』序文が、思索の刺激を受けた著作としてフレーゲを明示した。序文の日付,W-458,1918,確定,The preface to the Tractatus (dated 1918) explicitly names Frege among the writings by which its thoughts were stimulated.
+HUME,FOUNDATIONS_OF_ARITHMETIC,影響,『算術の基礎』§63でヒューム『人間本性論』を引き、数の相等条件を検討した（「ヒュームの原理」は後世の呼び名）,W-458,1884,確定,Section 63 of The Foundations of Arithmetic cites Hume's Treatise in examining the criterion for identity of number ('Hume's Principle' is a later name).
+RUSSELL,WITTGENSTEIN,師弟,ケンブリッジで非公式に師事した（正式入学は1912年1月で区別）,W-458,1911,確定,He studied informally under Russell at Cambridge (formal matriculation was January 1912).
+PROBLEMS_OF_PHILOSOPHY,KANT,批判,第8章で、認識主体の構造だけでは論理・算術の必然性を保証できないと批判した,W-458,1912,確定,Chapter 8 criticizes the view that the structure of the knowing subject can guarantee the necessity of logic and arithmetic.
+WITTGENSTEIN,TRACTATUS,著述,独語誌への初出年（序文1918年、英独対訳本1922年とは区別）,W-458,1921,確定,Year of first publication in a German journal (distinct from the 1918 preface and the 1922 bilingual edition).
+QUINE,KANT,批判,「二つのドグマ」§1で、カントの分析判断の規定は主語・述語形に限られ、「含む」が比喩にとどまると批判した,W-458,1951,確定,"Section 1 of 'Two Dogmas' criticizes Kant's account of analytic judgment as limited to subject-predicate form, with 'containment' remaining a metaphor."
+TWO_DOGMAS,LOCKE,批判,§5で、ロックらに帰される語ごとの経験論を批判した（クワイン自身の読みとして記録）,W-458,1951,確定,Section 5 criticizes the word-by-word empiricism attributed to Locke and others (recorded as Quine's own reading).
+FREGE,FOUNDATIONS_OF_ARITHMETIC,著述,初刊年,W-458,1884,確定,Year of first publication.
+RUSSELL,PROBLEMS_OF_PHILOSOPHY,著述,初刊年,W-458,1912,確定,Year of first publication.
+QUINE,TWO_DOGMAS,著述,原論文の刊行年,W-458,1951,確定,Year the original paper was published.
+NIETZSCHE,FOUCAULT,影響,フーコーの同年論考が、ニーチェの系譜学から単一起源に遡らない方法を論じた（公刊確認年）,W-458,1971,確定,Foucault's essay of the same year takes from Nietzsche's genealogy a method that does not trace back to a single origin (year of publication).
+NIETZSCHE,NIETZSCHE_GENEALOGY_HISTORY,影響,論考はニーチェの用語と事例を明示して展開する,W-458,1971,確定,The essay explicitly develops Nietzsche's terms and examples.
+FOUCAULT,NIETZSCHE_GENEALOGY_HISTORY,著述,イポリット追悼論集に初出,W-458,1971,確定,First published in a memorial volume for Hyppolite.
+HUSSERL,DERRIDA,影響,デリダは「幾何学の起源」を仏訳し、序説で理念の伝承と書記を考察した（公刊確認年）,W-458,1962,確定,"Derrida translated Husserl's 'Origin of Geometry' into French and, in his introduction, examined the transmission of ideality and writing (year of publication)."
+VOICE_AND_PHENOMENON,HUSSERL,批判,『論理学研究』の表現／指標の区分から、内的な声の純粋な自己現前を問い直した（現象学全体の否定ではない）,W-458,1967,確定,"Starting from the expression/indication distinction of the Logical Investigations, it re-questions the pure self-presence of the inner voice (not a rejection of phenomenology as a whole)."
+DERRIDA,VOICE_AND_PHENOMENON,著述,原著刊行年,W-458,1967,確定,Year the original was published.
+KANT,FOUCAULT_WHAT_IS_ENLIGHTENMENT,影響,カントの1784年の同名論考を明示的に読み直した（The Foucault Reader 所収版の年）,W-458,1984,確定,It explicitly re-reads Kant's essay of the same name from 1784 (year of the version in The Foucault Reader).
+FOUCAULT,FOUCAULT_WHAT_IS_ENLIGHTENMENT,著述,The Foucault Reader 所収版の年。カントの同名論考とは別作品,W-458,1984,確定,Year of the version in The Foucault Reader; a different work from Kant's essay of the same name.
+PEIRCE,DESCARTES,批判,『四つの無能力の帰結』冒頭で、全面的懐疑から出発できないと明記した,W-458,1868,確定,"At the opening of 'Some Consequences of Four Incapacities', Peirce states explicitly that one cannot begin from complete doubt."
+MILL,WILLIAM_JAMES,影響,『プラグマティズム』の献辞で、実用主義的な心の開き方を最初にミルから学んだと明記した（証言の公刊年）,W-458,1907,確定,"In the dedication of Pragmatism, James states that he first learned the pragmatic openness of mind from Mill (year the testimony was published)."
+HEGEL,DEWEY,影響,デューイは1930年の回想で、ヘーゲルが自分の思想に残した影響を証言した。年は大学院在学期の中点で、初読年の断定ではない,W-458,1883,推定,"In a 1930 retrospect, Dewey testified to the influence Hegel left on his thought; the year is the midpoint of his graduate studies, not a claim about when he first read Hegel."
+EMPIRICISM,PRAGMATISM,影響,ジェイムズは『プラグマティズム』第2講で、自らの立場を経験論を徹底するものと述べた（ジェイムズの系統に限定し、学派全体の起源には一般化しない）,W-458,1907,確定,"In Lecture II of Pragmatism, James describes his position as a radicalized empiricism (limited to James's line, not generalized to the origin of the whole school)."
+HOW_TO_MAKE_OUR_IDEAS_CLEAR,DESCARTES,批判,第1節で、明晰に思えることと実際の明晰さの混同を指摘した,W-458,1878,確定,Its first section points out the confusion between seeming clear and being actually clear.
+PRAGMATISM_JAMES,RATIONALISM,批判,第2講で、合理主義の固定した原理や閉じた体系を批判した,W-458,1907,確定,Lecture II criticizes rationalism's fixed principles and closed systems.
+PEIRCE,HOW_TO_MAKE_OUR_IDEAS_CLEAR,著述,原論文の刊行年,W-458,1878,確定,Year the original paper was published.
+WILLIAM_JAMES,PRAGMATISM_JAMES,著述,講義を単行本として刊行した年,W-458,1907,確定,Year the lectures were published as a book.
+HOW_TO_MAKE_OUR_IDEAS_CLEAR,PRAGMATISM_JAMES,影響,ジェイムズは第2講で、パースの原論文とその格率を明記した,W-458,1907,確定,"In Lecture II, James explicitly names Peirce's paper and its maxim."
+DEWEY,PRAGMATISM,帰属,ジェイムズは第2講で、デューイを実用主義的な真理論の論者として名指しした,W-458,1907,確定,"In Lecture II, James names Dewey as a proponent of the pragmatic theory of truth."
+NAGARJUNA,MMK,著述,ナーガールジュナの主著,W-459,200,推定,Nagarjuna's masterwork.
+MMK,SUNYATA,影響,『中論』は空を論証の形で確立した書。種別は系譜（概念→概念）の条件に合わないため影響で代用（RECONCILIATION §2）,W-459,200,推定,"The Mūlamadhyamakakārikā established emptiness in the form of argument; since the type 'genealogy' does not cover work-to-concept, 'influence' is used instead (RECONCILIATION §2)."
+NAGARJUNA,MADHYAMAKA,提唱,中観派の祖とされる,W-459,200,推定,Regarded as the founder of Madhyamaka.
+NAGARJUNA,MAHAYANA,帰属,大乗仏教の代表的論師,W-459,200,推定,A representative master of Mahayana.
+MAHAYANA,MADHYAMAKA,系譜,インド大乗の二大学派の一つ,W-459,200,推定,One of the two great schools of Indian Mahayana.
+MAHAYANA,YOGACARA,系譜,インド大乗の二大学派の一つ,W-459,350,推定,One of the two great schools of Indian Mahayana.
+SUNYATA,VIJNAPTIMATRATA,系譜,唯識は空を三性説で解釈し直す形で展開した（定説）,W-459,350,推定,Yogācāra developed by reinterpreting emptiness through the three-natures doctrine (received view).
+ALAYA,VIJNAPTIMATRATA,系譜,阿頼耶識は唯識説の体系の根幹,W-459,350,推定,The ālaya-vijñāna is the root of the Yogācāra system.
+TRIMSIKA,YOGACARA,帰属,唯識派の綱要書,W-459,400,推定,The compendium of the Yogācāra school.
+MADHYAMAKA,YOGACARA,対立,6世紀の清弁（中観）と護法（唯識）の空有論争に代表される、インド大乗の定説の対置,W-459,550,推定,"The received opposition within Indian Mahayana, exemplified by the sixth-century emptiness-versus-existence debate between Bhāviveka (Madhyamaka) and Dharmapāla (Yogācāra)."
+HUISI,ZHIYI,師弟,智顗は大蘇山で慧思に師事した,W-459,560,推定,Zhiyi studied under Huisi at Mount Dasu.
+ZHIYI,TIANTAI,提唱,天台宗の実質的な開祖,W-459,575,推定,The effective founder of Tiantai.
+ZHIYI,MOHE_ZHIGUAN,著述,智顗の講説を弟子灌頂が筆録した,W-459,594,確定,"Zhiyi's lectures, recorded in writing by his disciple Guanding."
+ZHIYI,YINIAN_SANQIAN,提唱,『摩訶止観』で説いた,W-459,594,確定,Expounded in the Mohe Zhiguan.
+ZHIYI,SANDI,提唱,智顗が三諦円融として体系化した,W-459,594,推定,Systematized by Zhiyi as the perfect interfusion of the three truths.
+MMK,SANDI,影響,天台の三諦説は『中論』観四諦品の偈を典拠とする（天台側の明示）,W-459,594,推定,The Tiantai three-truths doctrine takes as its scriptural source the verse of the Mūlamadhyamakakārikā's chapter on the four truths (explicit on the Tiantai side).
+MADHYAMAKA,TIANTAI,系譜,天台宗は龍樹を高祖として系譜に置く,W-459,575,推定,Tiantai places Nagarjuna in its lineage as its lofty founder.
+MOHE_ZHIGUAN,TIANTAI,帰属,天台三大部の一つ,W-459,594,確定,One of the three great Tiantai works.
+XUANZANG,CHENG_WEISHI_LUN,著述,玄奘が護法の説を軸に諸注釈を合糅して訳・編纂した,W-459,659,確定,"Translated and compiled by Xuanzang, weaving together the several commentaries with Dharmapāla's as the axis."
+XUANZANG,KUIJI,師弟,窺基は玄奘の訳場で学んだ高弟,W-459,655,推定,Kuiji was the leading disciple who studied in Xuanzang's translation bureau.
+KUIJI,FAXIANG,提唱,法相宗の祖とされる,W-459,660,推定,Regarded as the founder of Faxiang.
+YOGACARA,FAXIANG,系譜,玄奘が伝えた唯識が中国で法相宗となった,W-459,660,推定,The Yogācāra that Xuanzang transmitted became the Faxiang school in China.
+CHENG_WEISHI_LUN,FAXIANG,帰属,法相宗の根本論書,W-459,659,確定,The foundational treatise of Faxiang.
+TRIMSIKA,CHENG_WEISHI_LUN,影響,『成唯識論』は『唯識三十頌』の注釈書,W-459,659,確定,The Cheng Weishi Lun is a commentary on the Triṃśikā.
+ZHIYAN,FAZANG,師弟,法蔵は智儼に師事した,W-459,663,推定,Fazang studied under Zhiyan.
+FAZANG,HUAYAN,提唱,華厳宗の教学の大成者（第三祖）,W-459,680,推定,The great completer of Huayan teaching (third patriarch).
+FAZANG,WUJIAOZHANG,著述,法蔵の主著,W-459,680,推定,Fazang's masterwork.
+FAZANG,FAJIE_YUANQI,提唱,法界縁起の体系化,W-459,680,推定,He systematized the dependent origination of the dharma realm.
+PRATITYA_SAMUTPADA,FAJIE_YUANQI,系譜,縁起説を相即相入の世界観へ押し広げた,W-459,680,推定,It widened dependent origination into a worldview of mutual identity and interpenetration.
+HUAYAN,TIANTAI,対立,中国仏教教学の二大体系として対置される（教判で互いに相手を下位に置く）,W-459,680,推定,Set against each other as the two great systems of Chinese Buddhist doctrine (each placing the other lower in its classification of teachings).
+HUINENG,CHAN,帰属,禅宗六祖,W-459,677,推定,Sixth Patriarch of Chan.
+HUINENG,DUNWU,提唱,『六祖壇経』に見える頓悟の教え,W-459,700,推定,The teaching of sudden awakening as seen in the Platform Sutra.
+PLATFORM_SUTRA,CHAN,帰属,禅宗の根本の書の一つ,W-459,780,推定,One of the foundational books of Chan.
+HUIGUO,KUKAI,師弟,空海は長安青龍寺で恵果から両部の灌頂を受けた,W-459,805,確定,"At Qinglong Temple in Chang'an, Kūkai received initiation into both mandalas from Huiguo."
+RUJING,DOGEN,師弟,道元は天童山で如浄に師事し嗣法した,W-459,1225,確定,"At Mount Tiantong, Dōgen studied under Rujing and received dharma transmission."
+RUJING,CHAN,帰属,宋代曹洞禅の僧,W-459,1225,推定,A Caodong Chan monk of the Song dynasty.
+SAICHO,TIANTAI,帰属,唐で天台を学び、日本天台宗を開いた,W-459,806,確定,He studied Tiantai in Tang China and founded Japanese Tendai.
+ZHOU_DUNYI,TAIJITU_SHUO,著述,周敦頤の主著,W-459,1070,推定,Zhou Dunyi's masterwork.
+ZHOU_DUNYI,CHENG_HAO,師弟,二程は少年期に周敦頤に学んだ（『宋史』道学伝）,W-459,1046,推定,"The two Chengs studied under Zhou Dunyi in their youth (Song Shi, Biographies of Daoxue)."
+ZHOU_DUNYI,CHENG_YI,師弟,二程は少年期に周敦頤に学んだ（『宋史』道学伝）,W-459,1046,推定,"The two Chengs studied under Zhou Dunyi in their youth (Song Shi, Biographies of Daoxue)."
+CHENG_YI,XING_JI_LI,提唱,「性即理也」は程頤の語,W-459,1080,推定,'Nature is principle' is Cheng Yi's phrase.
+CHENG_YI,CHENG_ZHU,提唱,程朱学の源,W-459,1080,推定,The source of the Cheng–Zhu school.
+CHENG_HAO,CHENG_ZHU,帰属,二程として程朱学の源に数えられる,W-459,1080,推定,"Counted, as one of the Two Chengs, among the sources of the Cheng–Zhu school."
+ZHU_XI,CHENG_ZHU,帰属,程朱学の大成者,W-459,1175,推定,The great completer of the Cheng–Zhu school.
+CHENG_YI,ZHU_XI,影響,朱子は二程の学を宗とし、『近思録』に二程の語を最も多く収めた,W-459,1175,確定,Zhu Xi took the Chengs' learning as his orthodoxy and included their words most abundantly in the Reflections on Things at Hand.
+ZHANG_ZAI,ZHU_XI,影響,朱子は張載の『西銘』に注（『西銘解』）を付け、『近思録』に収めた,W-459,1175,推定,Zhu Xi wrote a commentary on Zhang Zai's Western Inscription and included it in the Reflections on Things at Hand.
+TAIJITU_SHUO,LI_QI,影響,朱子は『太極図説解』（1173）で太極を理として読み、理気論の土台にした,W-459,1173,推定,"In his Explanation of the Diagram of the Supreme Polarity (1173), Zhu Xi read the Supreme Polarity as principle, making it a foundation of the theory of li and qi."
+XING_JI_LI,LI_QI,系譜,理気論は性即理を宇宙論へ広げたもの,W-459,1200,推定,The theory of li and qi widened 'nature is principle' into a cosmology.
+ZHU_XI,JINSILU,著述,呂祖謙との共編,W-459,1175,確定,Co-compiled with Lü Zuqian.
+ZHU_XI,SISHU_JIZHU,著述,朱子の主著,W-459,1190,確定,Zhu Xi's masterwork.
+ANALECTS,SISHU_JIZHU,影響,『四書章句集注』は『論語』を含む四書への朱子の注釈。向きは原典→注釈書に直した（RECONCILIATION §2）,W-459,1190,確定,The Collected Commentaries on the Four Books is Zhu Xi's commentary on the Four Books including the Analects; the direction has been set from classic to commentary (RECONCILIATION §2).
+LU_JIUYUAN,XIN_JI_LI,提唱,「心即理」は陸九淵の主張,W-459,1175,推定,'The mind is principle' is Lu Jiuyuan's claim.
+LU_JIUYUAN,LU_WANG,提唱,陸王学の源,W-459,1175,推定,The source of the Lu–Wang school.
+WANG_YANGMING,LU_WANG,帰属,陽明学の祖,W-459,1508,推定,Founder of the Yangming school.
+WANG_YANGMING,XIN_JI_LI,影響,王陽明は龍場の悟り以降「心即理」を中心に据えた。提唱者は陸九淵とし、王については「実現」にあたる種別の代用として影響で結ぶ（DESIGN.md 未決事項）,W-459,1508,推定,"After his enlightenment at Longchang, Wang Yangming placed 'the mind is principle' at his center; Lu Jiuyuan remains its proponent, and Wang is linked by influence as a substitute for the missing type 'realization' (DESIGN.md, open questions)."
+LU_JIUYUAN,WANG_YANGMING,影響,王陽明は「象山文集序」（1520）で陸九淵の学を孟子の学として称揚した,W-459,1520,確定,"In his preface to the Collected Works of Xiangshan (1520), Wang Yangming praised Lu Jiuyuan's learning as the learning of Mencius."
+WANG_YANGMING,CHUANXILU,著述,王陽明の語録・書簡（弟子たちの編）,W-459,1518,確定,Wang Yangming's recorded sayings and letters (compiled by his disciples).
+LU_JIUYUAN,ZHU_XI,対立,1175年の鵝湖の会で、学問の方法（道問学か尊徳性か）を争った,W-459,1175,確定,"At the Goose Lake meeting of 1175, they disputed the method of learning (the path of inquiry versus honoring the virtuous nature)."
+XING_JI_LI,XIN_JI_LI,対立,宋明理学の主軸の対立（定説）,W-459,1175,推定,The central opposition of Song–Ming Neo-Confucianism (received view).
+CHENG_ZHU,LU_WANG,対立,理学と心学の対立（定説）,W-459,1175,推定,The opposition of the learning of principle and the learning of the mind (received view).
+CONFUCIANISM,CHENG_ZHU,系譜,宋代の新儒学として儒家を継ぐ,W-459,1080,推定,It succeeds the Confucian school as the Neo-Confucianism of the Song.
+CONFUCIANISM,LU_WANG,系譜,宋代から明代の新儒学として儒家を継ぐ,W-459,1175,推定,It succeeds the Confucian school as the Neo-Confucianism of the Song and Ming.
+MENCIUS,LU_JIUYUAN,影響,陸九淵は自らの学を「孟子を読んで自得した」と述べた（『象山語録』）,W-459,1175,推定,Lu Jiuyuan said his learning was 'attained by myself from reading Mencius' (Recorded Sayings of Xiangshan).
+FUJIWARA_SEIKA,HAYASHI_RAZAN,師弟,羅山は1604年に惺窩に入門した,W-459,1604,確定,Razan entered Seika's school in 1604.
+FUJIWARA_SEIKA,CHENG_ZHU,帰属,近世日本の朱子学の祖,W-459,1600,推定,Founder of Zhu Xi learning in early-modern Japan.
+HAYASHI_RAZAN,CHENG_ZHU,帰属,幕府に仕えた朱子学者,W-459,1607,推定,A Zhu Xi scholar in the shogunate's service.
+NAKAE_TOJU,LU_WANG,帰属,日本陽明学の祖,W-459,1644,推定,Founder of Japanese Yangming learning.
+WANG_YANGMING,NAKAE_TOJU,影響,藤樹は1644年に『陽明全書』を読んで陽明学へ転じた（年譜）,W-459,1644,推定,In 1644 Tōju read the Complete Works of Yangming and turned to Yangming learning (his chronological biography).
+YAMAGA_SOKO,SEIKYO_YOROKU,著述,素行の主著,W-459,1665,確定,Sokō's masterwork.
+YAMAGA_SOKO,CHENG_ZHU,批判,『聖教要録』で宋儒の学を退け、そのため1666年に赤穂へ配流された,W-459,1665,確定,"In the Essentials of the Sagely Teaching he rejected Song Confucianism, for which he was exiled to Akō in 1666."
+HAYASHI_RAZAN,YAMAGA_SOKO,師弟,素行は少年期に林羅山に入門した,W-459,1630,推定,Sokō entered Hayashi Razan's school in his youth.
+ITO_JINSAI,KOGIGAKU,提唱,古義堂を開き古義学を唱えた,W-459,1662,推定,He opened the Kogidō and proclaimed Ancient Meaning learning.
+ITO_JINSAI,GOMO_JIGI,著述,仁斎の主著,W-459,1683,推定,Jinsai's masterwork.
+ITO_JINSAI,CHENG_ZHU,批判,『語孟字義』で宋儒の「理」中心の解釈を退けた,W-459,1683,推定,"In the Meanings of Terms in the Analects and Mencius, he rejected the Song Confucians' principle-centered interpretation."
+ANALECTS,ITO_JINSAI,影響,仁斎は『論語』を「最上至極宇宙第一の書」と呼んだ（『論語古義』総論）,W-459,1683,推定,"Jinsai called the Analects 'the supreme, ultimate, first book of the universe' (General Introduction to the Ancient Meanings of the Analects)."
+MENCIUS,ITO_JINSAI,影響,仁斎は『孟子』を『論語』の義疏として重んじ、『孟子古義』を著した,W-459,1683,推定,Jinsai prized the Mencius as a subcommentary on the Analects and wrote the Ancient Meanings of the Mencius.
+CONFUCIANISM,KOGIGAKU,系譜,古義学は儒学の内部から生まれた一派。向きと種別は学派→学派の系譜に直した（RECONCILIATION §2）,W-459,1662,推定,Ancient Meaning learning arose from within Confucian learning; direction and type have been set as a school-to-school genealogy (RECONCILIATION §2).
+OGYU_SORAI,KOBUNJIGAKU,提唱,古文辞学の創始者,W-459,1717,推定,Founder of Ancient Phraseology learning.
+OGYU_SORAI,BENDO,著述,徂徠の主著,W-459,1717,推定,Sorai's masterwork.
+OGYU_SORAI,ITO_JINSAI,批判,『蘐園随筆』（1714）で仁斎の説を批判した,W-459,1714,確定,"In the Ken'en zuishitsu (1714), he criticized Jinsai's doctrines."
+OGYU_SORAI,CHENG_ZHU,批判,『弁道』で、道を内面の理とする宋儒の説を退け、先王の制度とした,W-459,1717,推定,"In Distinguishing the Way, he rejected the Song view of the Way as inner principle and made it the institutions of the Early Kings."
+KAMO_MABUCHI,MOTOORI_NORINAGA,師弟,1763年「松坂の一夜」で対面し、翌年入門した,W-459,1763,確定,"They met on the 'night at Matsusaka' in 1763, and Norinaga entered Mabuchi's school the following year."
+KAMO_MABUCHI,KOKUGAKU,帰属,国学の四大人の一人,W-459,1765,推定,One of the four great men of Kokugaku.
+MOTOORI_NORINAGA,KOKUGAKU,帰属,国学の大成者,W-459,1798,推定,The great completer of Kokugaku.
+MOTOORI_NORINAGA,KOJIKIDEN,著述,宣長の主著,W-459,1798,確定,Norinaga's masterwork.
+MOTOORI_NORINAGA,MONO_NO_AWARE,提唱,『紫文要領』『石上私淑言』（1763）で説いた,W-459,1763,推定,Expounded in the Shibun yōryō and the Isonokami sasamegoto (1763).
+MOTOORI_NORINAGA,CONFUCIANISM,批判,『直毘霊』（1771）で儒の「漢意」を退けた,W-459,1771,確定,"In Naobi no mitama (1771), he rejected the 'Chinese heart' of Confucianism."
