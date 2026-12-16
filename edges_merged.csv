@@ -251,3 +251,133 @@ MOTOORI_NORINAGA,KOKUGAKU,帰属,国学の大成者,W-459,1798,推定,The great 
 MOTOORI_NORINAGA,KOJIKIDEN,著述,宣長の主著,W-459,1798,確定,Norinaga's masterwork.
 MOTOORI_NORINAGA,MONO_NO_AWARE,提唱,『紫文要領』『石上私淑言』（1763）で説いた,W-459,1763,推定,Expounded in the Shibun yōryō and the Isonokami sasamegoto (1763).
 MOTOORI_NORINAGA,CONFUCIANISM,批判,『直毘霊』（1771）で儒の「漢意」を退けた,W-459,1771,確定,"In Naobi no mitama (1771), he rejected the 'Chinese heart' of Confucianism."
+UPANISHADS,BRAHMAN_ATMAN,影響,『ウパニシャッド』が宇宙原理ブラフマンと内在的自己アートマンの同一性を中心思想として展開した。,W-474,-700,推定,The Upanishads articulated the identity of cosmic Brahman and inner Atman.
+BUDDHA,BRAHMAN_ATMAN,批判,ブッダ（初期仏教）は不変の実体的自己（アートマン）を否定する無我説を説き、ウパニシャッドの梵我一如を批判した。,W-474,-500,推定,"Buddha rejected a permanent Atman through the doctrine of non-self, criticizing Upanishadic substantialism."
+UPANISHADS,VEDANTA,影響,『ウパニシャッド』はヴェーダの窮極（ヴェーダーンタ）として、後代のヴェーダーンタ学派の根本聖典となった。,W-474,400,推定,The Upanishads served as the foundational scriptures for the later Vedanta school.
+VEDANTA,ADVAITA_VEDANTA,系譜,ヴェーダーンタ学派内部の諸解釈から、シャンカラの不二一元論が展開・大成された。,W-474,750,推定,Advaita Vedanta developed within the broader Vedanta exegetical tradition.
+BRAHMAN_ATMAN,ADVAITA_VEDANTA,影響,梵我一如の思想を徹底した一元論へと理論化したのが不二一元論である。,W-474,750,推定,Advaita Vedanta systematized the Upanishadic Brahman-Atman identity into strict non-dualism.
+ADVAITA_VEDANTA,MAYA_CONCEPT,影響,不二一元論はブラフマン唯一実在のもとで多様な世界の現れを説明するためマーヤー概念を展開した。,W-474,750,推定,Advaita Vedanta elaborated the concept of Maya to account for empirical multiplicity.
+ADVAITA_VEDANTA,SUNYATA,批判,不二一元論（シャンカラの『ブラフマ・スートラ註解』等）は中観派の空を存在根拠を欠く虚無説として批判した。,W-474,750,推定,Advaita Vedanta criticized Madhyamaka Sunyata as nihilistic for denying an ontological ground.
+NAGARJUNA,NYAYA,批判,ナーガールジュナは『廻諍論』においてニヤーヤ学派の認識手段（プラマーナ）論を論理的に批判した。,W-474,150,推定,Nagarjuna criticized the Nyaya theory of valid epistemic means (pramana) in the Vigrahavyavartani.
+VAISHESHIKA,NYAYA,影響,ヴァイシェーシカ学派の存在論・カテゴリー論が姉妹学派ニヤーヤ学派に統合・影響を与えた。,W-474,300,推定,Vaisheshika ontology and categories were integrated into the allied Nyaya tradition.
+SAMKHYA,PURUSHA_PRAKRITI,影響,サーンキヤ学派が世界構成の二原理としてプルシャとプラクリティの体系を確立した。,W-474,-400,推定,The Samkhya school formulated the dualist framework of Purusha and Prakriti.
+PRATITYA_SAMUTPADA,PURUSHA_PRAKRITI,対立,諸法が因縁によって生起し固定実体を持たないとする縁起説と、恒常なプルシャ・プラクリティを置く二元論が対置される。,W-474,-400,推定,Dependent origination (Pratityasamutpada) stands opposed to the eternal dualism of Purusha and Prakriti.
+JAINISM,ANEKANTAVADA,影響,ジャイナ教がその存在論・認識論の中核として非一面論（多面的真理観）を展開した。,W-474,-500,推定,Jainism developed Anekantavada (many-sidedness) as its core epistemological stance.
+BUDDHA,JAINISM,対立,沙門運動の中で、極端な苦行と実体的霊魂（ジーヴァ）を説くジャイナ教と、中道・無我を説く仏教が対立した。,W-474,-500,推定,Buddhism and Jainism emerged as rival sramana traditions over asceticism and the nature of the self.
+CHARVAKA,UPANISHADS,批判,チャールヴァーカ学派は知覚のみを根拠とする唯物論の立場から、ヴェーダ・ウパニシャッドの権威と輪廻を批判した。,W-474,-500,推定,"Charvaka materialism rejected the authority of the Vedas, Upanishads, and rebirth."
+CHARVAKA,PRATITYA_SAMUTPADA,対立,因果・業報を否定するチャールヴァーカ学派と、縁起と業を説く仏教思想が対置される。,W-474,-500,推定,Charvaka rejection of karmic causality contrasts with the Buddhist doctrine of Pratityasamutpada.
+MIMAMSA,VEDANTA,対立,ヴェーダの祭祀行為を重視するミーマーンサー（前ミーマーンサー）と、ブラフマンの知を重視するヴェーダーンタ（後ミーマーンサー）が対置される。,W-474,400,推定,Ritual-centered Mimamsa and knowledge-centered Vedanta form the classical pair of Vedic exegesis.
+ADVAITA_VEDANTA,NEO_VEDANTA,系譜,古典的な不二一元論が19世紀末の近代化・普遍主義的再解釈を経てネオ・ヴェーダーンタへと継承された。,W-474,1893,推定,Classical Advaita Vedanta evolved into Neo-Vedanta through late 19th-century reinterpretation.
+VIVEKANANDA,NEO_VEDANTA,提唱,ヴィヴェーカーナンダが1893年のシカゴ万国宗教会議以降、近代的・普遍的ヴェーダーンタ（ネオ・ヴェーダーンタ）を提唱した。,W-474,1893,確定,Vivekananda articulated Neo-Vedanta as a universalist philosophy from 1893 onward.
+VIVEKANANDA,ADVAITA_VEDANTA,帰属,ヴィヴェーカーナンダの思想は不二一元論の伝統に根ざす代表的実践である。,W-474,1893,確定,Vivekananda's philosophy belongs to and revitalizes the Advaita Vedanta tradition.
+ADVAITA_VEDANTA,RADHAKRISHNAN,影響,ラーダークリシュナンは不二一元論を継承しつつ、西洋観念論との比較哲学を通じて再構成した。,W-474,1923,確定,Radhakrishnan drew on Advaita Vedanta in his comparative and idealist philosophical works.
+RADHAKRISHNAN,NEO_VEDANTA,帰属,ラーダークリシュナンは20世紀のネオ・ヴェーダーンタを代表する哲学者である。,W-474,1923,確定,Radhakrishnan is a leading representative of 20th-century Neo-Vedanta.
+AUROBINDO,INTEGRAL_YOGA,提唱,オーロビンド・ゴーシュが『神聖な生』等で進化論的霊性哲学としてのインテグラル・ヨーガを提唱した。,W-474,1914,確定,Sri Aurobindo propounded Integral Yoga as an evolutionary spiritual philosophy.
+UPANISHADS,AUROBINDO,影響,オーロビンド・ゴーシュは『ウパニシャッド』への独自注釈を通じてインテグラル・ヨーガの理論を築いた。,W-474,1914,確定,Sri Aurobindo built his philosophy through original commentaries on the Upanishads.
+BACON,NOVUM_ORGANUM,著述,フランシス・ベーコンが1620年に『ノヴム・オルガヌム』を刊行した。,W-475,1620,確定,Francis Bacon published Novum Organum in 1620.
+BACON,EMPIRICISM,提唱,ベーコンが観察と実験に基づく帰納法を提唱し、イギリス経験論の祖となった。,W-475,1620,確定,"Bacon pioneered inductive method based on observation, initiating modern empiricism."
+NOVUM_ORGANUM,EMPIRICISM,帰属,『ノヴム・オルガヌム』は近代経験論の方法論的出発点をなす代表作である。,W-475,1620,確定,Novum Organum is a foundational work of modern empiricism.
+GROTIUS,NATURAL_LAW,提唱,グロティウスが『戦争と平和の法』（1625）で神の意志から独立した近代自然法概念を提唱した。,W-475,1625,確定,Grotius articulated modern rational natural law in De jure belli ac pacis (1625).
+HOBBES,LEVIATHAN,著述,ホッブズが1651年に『リヴァイアサン』を刊行した。,W-475,1651,確定,Thomas Hobbes published Leviathan in 1651.
+HOBBES,SOCIAL_CONTRACT,提唱,ホッブズが『リヴァイアサン』で自然状態からの契約による国家形成（社会契約）を体系的に提唱した。,W-475,1651,確定,Hobbes systematically formulated social contract theory in Leviathan.
+HOBBES,EMPIRICISM,帰属,ホッブズはすべての観念の起源を感覚に置く徹底した感覚論・経験論の系譜に属する。,W-475,1651,確定,Hobbes belongs to the empiricist tradition grounding all ideas in sensation.
+NATURAL_LAW,SOCIAL_CONTRACT,系譜,近代自然法思想（自然状態・自然権）を前提として社会契約論が構築された。,W-475,1651,推定,Social contract theory developed out of modern natural law conceptions of natural rights.
+LOCKE,SOCIAL_CONTRACT,影響,ロックが『統治二論』（1689）で所有権と抵抗権を含む自由主義的社会契約論を展開した。,W-475,1689,確定,Locke developed a liberal social contract theory of consent and property in Two Treatises.
+PASCAL,PENSEES,著述,パスカルの遺稿が1670年に『パンセ』として刊行された。,W-475,1670,確定,Pascal's posthumous fragments were published as Pensées in 1670.
+PASCAL,DESCARTES,批判,パスカルは『パンセ』においてデカルトの機械論的自然観と理性の万能性を「無用で不確実」として批判した。,W-475,1670,確定,Pascal criticized Descartes's mechanistic rationalism in Pensées.
+DESCARTES,MALEBRANCHE,影響,マルブランシュはデカルトの『人間論』に衝撃を受け、心身二元論を継承して機会原因論を展開した。,W-475,1674,確定,Malebranche adopted Cartesian dualism and developed occasionalism in response to Descartes.
+MALEBRANCHE,RATIONALISM,帰属,マルブランシュはデカルト以後のフランス合理主義を代表する哲学者である。,W-475,1674,確定,Malebranche is a major figure of post-Cartesian Continental rationalism.
+VOLTAIRE,ENLIGHTENMENT,帰属,ヴォルテールは18世紀フランス啓蒙思想を代表する中心人物である。,W-475,1734,確定,Voltaire is a central representative of the French Enlightenment.
+LOCKE,VOLTAIRE,影響,ヴォルテールは『哲学書簡』（1734）でロックの経験論を明示的に称揚しフランスへ導入した。,W-475,1734,確定,Voltaire explicitly championed Lockean empiricism in his Letters on the English (1734).
+MONTESQUIEU,SPIRIT_OF_THE_LAWS,著述,モンテスキューが1748年に『法の精神』を刊行した。,W-475,1748,確定,Montesquieu published The Spirit of the Laws in 1748.
+MONTESQUIEU,ENLIGHTENMENT,帰属,モンテスキューはフランス啓蒙思想を代表する政治思想家である。,W-475,1748,確定,Montesquieu belongs to the core thinkers of the French Enlightenment.
+LOCKE,MONTESQUIEU,影響,モンテスキューは『法の精神』でロック『統治二論』の権力制限・分立論を継承し三権分立へ発展させた。,W-475,1748,確定,Montesquieu built upon Locke's constitutionalism to formulate the separation of powers.
+ROUSSEAU,THE_SOCIAL_CONTRACT,著述,ルソーが1762年に『社会契約論』を刊行した。,W-475,1762,確定,Jean-Jacques Rousseau published The Social Contract in 1762.
+ROUSSEAU,SOCIAL_CONTRACT,影響,ルソーが『社会契約論』で一般意志による人民主権の社会契約概念へと再構成した。,W-475,1762,確定,Rousseau reshaped social contract theory around the general will and popular sovereignty.
+ROUSSEAU,ENLIGHTENMENT,帰属,ルソーは啓蒙思想の内部から文明と理性を批判的に問い直した同時代の大思想家である。,W-475,1762,確定,Rousseau participated in and critically challenged the French Enlightenment.
+ROUSSEAU,KANT,影響,カントはルソーの著作によって「人間性を尊ぶこと」を学んだと手記で明示的に証言している。,W-475,1764,確定,Kant explicitly testified that Rousseau taught him to honor human dignity and moral autonomy.
+DIDEROT,ENCYCLOPEDIE,著述,ディドロがダランベールとともに『百科全書』（1751〜1772）の編集・執筆を主導した。,W-475,1751,確定,Diderot directed the editing and writing of the Encyclopédie starting in 1751.
+ENCYCLOPEDIE,ENLIGHTENMENT,帰属,『百科全書』はフランス啓蒙思想の知の体系化を象徴する代表作である。,W-475,1751,確定,The Encyclopédie is the flagship collective work of the Enlightenment.
+DIDEROT,ENLIGHTENMENT,提唱,ディドロが『百科全書』事業を通じて理性と批判に基づく啓蒙思想運動を推進した。,W-475,1751,確定,Diderot championed the Enlightenment movement through the Encyclopédie project.
+BACON,ENCYCLOPEDIE,影響,『百科全書』の序文・学問分類樹においてベーコンの人間知識分類を明示的に継承した。,W-475,1751,確定,The Encyclopédie explicitly modeled its tree of knowledge on Francis Bacon's classification.
+EMPIRICISM,ENLIGHTENMENT,系譜,イギリス経験論の認識論・科学観が18世紀フランス啓蒙思想へと継承された。,W-475,1751,推定,British empiricism fed directly into the philosophical foundations of the French Enlightenment.
+ENLIGHTENMENT,KANT,影響,カントは論文「啓蒙とは何か」（1784）で啓蒙思想の理念を引き継ぎ、理性の自律として定式化した。,W-475,1784,確定,"Kant inherited and defined the Enlightenment ideal in ""What Is Enlightenment?"" (1784)."
+FREGE,CARNAP,師弟,イェーナでフレーゲの論理学を受講。1910〜14年の受講ノートが残る。,W-476,1910,確定,Carnap’s surviving lecture notes span 1910–14 at Jena.
+TRACTATUS,VIENNA_CIRCLE,影響,学団が『論考』の精読を開始。言語批判の発想を導入したが著者本人の加入ではない。,W-476,1925,確定,The Circle began close readings and took up the idea of philosophy as critique of language. Its author was not a member.
+CARNAP,VIENNA_CIRCLE,帰属,ウィーン着任に伴う参加。,W-476,1926,確定,Carnap joined upon taking up a post in Vienna.
+CARNAP,CARNAP_AUFBAU,著述,ドイツ語初版。,W-476,1928,確定,First German edition.
+CARNAP_AUFBAU,VIENNA_CIRCLE,帰属,学団の代表作。刊行年を代理に置き、評価確立の時点とはしない。,W-476,1928,推定,A classic of the Circle; publication proxies its reception.
+CARNAP,LOGICAL_POSITIVISM,帰属,代表者。ハーン、ノイラートとともに学団宣言に署名。,W-476,1929,確定,A leading representative who signed its manifesto with Hahn and Neurath.
+TWO_DOGMAS,CARNAP_AUFBAU,批判,第5節で時空点への性質付与を感覚与件と論理へ翻訳できていないと批判。,W-476,1951,確定,Section 5 objects that statements attributing qualities to spacetime points lack a translation into sense data and logic.
+HORKHEIMER,FRANKFURT_SCHOOL,帰属,所長就任講演で哲学と社会科学を結ぶ研究綱領を提示。,W-476,1931,確定,His inaugural address outlined a program joining philosophy and social science.
+HORKHEIMER,LOGICAL_POSITIVISM,批判,「形而上学に対する最新の攻撃」でカルナップらの物理主義と個別科学の絶対視を批判。,W-476,1937,確定,The Latest Attack on Metaphysics criticized physicalism and the elevation of special sciences.
+ADORNO,FRANKFURT_SCHOOL,帰属,第一世代。研究所長就任年を記録し初参加年とはしない。,W-476,1958,確定,"Leading first-generation figure, dated by directorship rather than first involvement."
+HABERMAS,FRANKFURT_SCHOOL,帰属,第二世代。フランクフルトでホルクハイマーの教授職を継いだ年。,W-476,1964,確定,"Second-generation figure, dated by succession to Horkheimer’s Frankfurt chair."
+HORKHEIMER,DIALECTIC_OF_ENLIGHTENMENT,著述,アドルノとの共著。公刊年。,W-476,1947,確定,"Co-authored with Adorno, dated by publication."
+ADORNO,DIALECTIC_OF_ENLIGHTENMENT,著述,ホルクハイマーとの共著。公刊年。,W-476,1947,確定,"Co-authored with Horkheimer, dated by publication."
+HABERMAS,THEORY_OF_COMMUNICATIVE_ACTION,著述,ドイツ語原著全2巻の刊行。,W-476,1981,確定,Publication of the two-volume German original.
+HABERMAS,FOUCAULT,批判,「近代、未完のプロジェクト」の結尾で名指しし、美的近代から反近代を正当化する潮流として批判。講演年。,W-476,1980,確定,The closing section of Modernity—An Incomplete Project names Foucault in a tendency the author criticizes as antimodernist. Dated by the lecture.
+BEAUVOIR,THE_SECOND_SEX,著述,フランス語原著の刊行年。,W-476,1949,確定,Publication of the French original.
+THE_SECOND_SEX,EXISTENTIALISM,帰属,第1巻序論で実存主義倫理の立場を明示。,W-476,1949,確定,The introduction explicitly adopts existentialist ethics.
+SARTRE,THE_SECOND_SEX,影響,第1巻第1部第1章で身体を状況として捉える際、サルトルをハイデガー、メルロ＝ポンティとともに明記。,W-476,1949,確定,"Volume I, part I, chapter 1 explicitly names Sartre alongside Heidegger and Merleau-Ponty on the body as situation."
+PHENOMENOLOGY,THE_SECOND_SEX,影響,第2巻で女性の身体を生きられた経験として記述する現象学的方法を用いる。,W-476,1949,確定,Volume II develops a phenomenological account of the lived body.
+HEGEL,THE_SECOND_SEX,影響,第1巻序論で他者論を引き、男女でなぜ相互性が成立しないのかを問う。,W-476,1949,確定,The introduction draws on Hegel to ask why reciprocity fails.
+HEIDEGGER,ARENDT,師弟,マールブルク大学で受講開始。博士指導はヤスパース。,W-476,1924,確定,Arendt began studying under Heidegger at Marburg; Jaspers supervised her doctorate.
+ARENDT,HUMAN_CONDITION_ARENDT,著述,英語初版。,W-476,1958,確定,First English edition.
+RAWLS,A_THEORY_OF_JUSTICE,著述,公正としての正義の体系書。初版年。,W-476,1971,確定,First edition of the systematic account of justice as fairness.
+KANT,A_THEORY_OF_JUSTICE,影響,第3節で契約説の一般化、第40節でカント的解釈を提示。,W-476,1971,確定,Section 3 generalizes the contract tradition and section 40 offers a Kantian interpretation.
+A_THEORY_OF_JUSTICE,UTILITARIANISM,批判,第5節で古典的功利主義は各人の別個性を軽視すると批判。,W-476,1971,確定,Section 5 argues that classical utilitarianism fails to respect the separateness of persons.
+NOZICK,ANARCHY_STATE_UTOPIA,著述,最小国家を擁護する著作の初版年。,W-476,1974,確定,First edition of Nozick’s defense of the minimal state.
+LOCKE,ANARCHY_STATE_UTOPIA,影響,第7章第1節で取得論を検討し、他者の境遇を悪化させないという形に但し書きを読み替える。,W-476,1974,確定,"Chapter 7, section I recasts Locke’s proviso as a constraint against worsening others’ position."
+ANARCHY_STATE_UTOPIA,A_THEORY_OF_JUSTICE,批判,第7章第2節で原初状態から保有の来歴を重視する権原理論は導けないと批判。,W-476,1974,確定,"Chapter 7, section II argues that the original position cannot yield a historical entitlement theory."
+MAHAYANA,JODO_SHU,系譜,浄土三部経と世親『浄土論』を正依とする大乗の一宗（ニッポニカ・世界大百科）,W-477,1175,推定,A Mahayana school taking the three Pure Land sutras and Vasubandhu's Treatise on the Pure Land as its basis.
+HONEN,JODO_SHU,提唱,安元元年（1175）に称名念仏に帰して立宗（デジタル大辞泉「法然」）,W-477,1175,確定,He founded the school in 1175 on the recited nembutsu.
+HONEN,SENCHAKU_SHU,著述,法然の主著。九条兼実の懇請で撰述（ブリタニカは弟子に執筆させたとする）,W-477,1198,確定,"Hōnen's masterwork, composed at Kujō Kanezane's request (Britannica says he had disciples write it down)."
+SENCHAKU_SHU,JODO_SHU,帰属,浄土宗立教開宗の書とされる（マイペディア）,W-477,1198,確定,Regarded as the founding text of the Jōdo school.
+HONEN,SHINRAN,師弟,親鸞は1201年（建仁1）に法然の弟子となった（世界大百科「法然」）,W-477,1201,確定,Shinran became Hōnen's disciple in 1201.
+SHINRAN,KYOGYOSHINSHO,著述,親鸞の主著。1224年成立説ほか諸説、1247年には成立（ニッポニカ）,W-477,1224,推定,"Shinran's masterwork; dated 1224 by one view among several, complete by 1247."
+NICHIREN,JODO_SHU,批判,『立正安国論』（1260）で天変地異を浄土教などの邪法の弘通によるとして排斥（ブリタニカ）,W-477,1260,確定,In the Risshō Ankoku Ron (1260) he blamed calamities on the spread of Pure Land teaching and rejected it.
+NISHI_AMANE,MEIROKUSHA,帰属,1873年に森有礼らと明六社を結成（ニッポニカ「西周」・精選版日本国語大辞典「明六社」）,W-477,1873,確定,He formed the Meirokusha with Mori Arinori and others in 1873.
+FUKUZAWA_YUKICHI,MEIROKUSHA,帰属,明六社の結成メンバー（デジタル大辞泉「明六社」）,W-477,1873,確定,A founding member of the Meirokusha.
+FUKUZAWA_YUKICHI,GAKUMON_NO_SUSUME,著述,1872年初編刊、1876年第17編まで（ニッポニカ）,W-477,1872,確定,"First part 1872, seventeenth part 1876."
+UTILITARIANISM,NISHI_AMANE,影響,西はミル『Utilitarianism』を『利学』（1877）として翻訳し、『人世三宝説』（1875）で功利主義の倫理を展開した（ニッポニカ「西周」）,W-477,1877,確定,Nishi translated Mill's Utilitarianism as Rigaku (1877) and developed a utilitarian ethics in 'Three Treasures of Human Life' (1875).
+NISHIDA_KITARO,ZEN_NO_KENKYU,著述,西田最初の体系的著作、1911年刊（ニッポニカ）,W-477,1911,確定,"Nishida's first systematic work, published 1911."
+WILLIAM_JAMES,ZEN_NO_KENKYU,影響,根本的立場〈純粋経験〉はW.ジェームズの用語に由来する（マイペディア「善の研究」）,W-477,1911,確定,"Its basic standpoint, 'pure experience', derives from William James's term."
+NISHIDA_KITARO,KYOTO_SCHOOL,提唱,京都学派は西田と田辺の哲学探究の伝統を引き継ぐ一群の総称（ブリタニカ「京都学派」）,W-477,1919,推定,The Kyoto School is the name for those who carried on the philosophical tradition of Nishida and Tanabe.
+TANABE_HAJIME,KYOTO_SCHOOL,帰属,1919年に西田の招きで京大助教授となり、西田とともに京都学派の学風を形成（ブリタニカ「京都学派」・ニッポニカ「田辺元」）,W-477,1919,推定,"Invited by Nishida to Kyoto in 1919, he formed the school's character together with Nishida."
+TANABE_HAJIME,SHU_NO_RONRI,提唱,『哲学研究』連載の「社会存在の論理」（1934〜35）などで種の論理を提唱（ニッポニカ）,W-477,1934,推定,He proposed the logic of species in 'The Logic of Social Existence' (1934–35) and related essays.
+TANABE_HAJIME,NISHIDA_KITARO,対立,「個体存在の論理」の西田哲学に対し「社会存在の論理」の田辺哲学は決定的に対立した（ブリタニカ「京都学派」）,W-477,1934,推定,Tanabe's 'logic of social existence' came into decisive opposition with Nishida's 'logic of individual existence'.
+HEGEL,TANABE_HAJIME,影響,カントの目的論研究を経てヘーゲルの弁証法に対決、『ヘーゲル哲学と弁証法』（1932）をまとめた（ブリタニカ「田辺元」）,W-477,1932,確定,After studying Kant's teleology he confronted Hegel's dialectic in Hegel's Philosophy and Dialectic (1932).
+NISHIDA_KITARO,NISHITANI_KEIJI,師弟,1921年、西田を慕って京都帝大哲学科に入学（ニッポニカ「西谷啓治」）,W-477,1921,確定,In 1921 he entered Kyoto Imperial University's philosophy department out of admiration for Nishida.
+NISHITANI_KEIJI,KYOTO_SCHOOL,帰属,京都帝大哲学科出身で同大教授となった（ニッポニカ）。京都学派の定義は京大哲学科出身者の総称（ブリタニカ）,W-477,1924,推定,"A Kyoto philosophy graduate and later professor there, within the Kyoto School as defined."
+SUNYATA,NISHITANI_KEIJI,影響,ニヒリズムの克服を「空」すなわち絶対の無に求めた（ニッポニカ「西谷啓治」）,W-477,1961,推定,"He sought to overcome nihilism in emptiness, that is, absolute nothingness."
+NISHIDA_KITARO,MIKI_KIYOSHI,師弟,『善の研究』に感動し、1917年京都帝大で西田に学んだ（ニッポニカ・世界大百科「三木清」）,W-477,1917,確定,"Moved by An Inquiry into the Good, he studied under Nishida at Kyoto from 1917."
+HEIDEGGER,MIKI_KIYOSHI,師弟,1922〜25年のドイツ留学でリッケルトやハイデッガーに学んだ（世界大百科・マイペディア「三木清」）,W-477,1923,推定,During study in Germany (1922–25) he studied under Rickert and Heidegger.
+NIETZSCHE,WATSUJI_TETSURO,影響,卒業翌年の1913年に『ニイチェ研究』を公刊（ニッポニカ「和辻哲郎」）,W-477,1913,確定,"He published Nietzsche Studies in 1913, the year after graduating."
+WATSUJI_TETSURO,NINGEN_NO_GAKU,著述,1934年刊。人と人との間柄が倫理であるという解釈を示した（ニッポニカ「和辻哲郎」）,W-477,1934,確定,Published 1934; it interpreted ethics as the betweenness of persons.
+ZHANG_ZAI,WANG_FUZHI,影響,「虚空はみな気」「理は気の中にある」とする、北宋の張載を継承した気一元論（世界大百科「王夫之」）,W-477,1685,推定,"His monism of qi ('all the void is qi', 'principle lies within qi') inherited the Northern Song thinker Zhang Zai."
+HUANG_ZONGXI,MINGYI_DAIFANGLU,著述,黄宗羲の主著。康煕2年（1663）完成（ブリタニカ）,W-477,1663,確定,"Huang Zongxi's masterwork, completed in 1663."
+MENCIUS,MINGYI_DAIFANGLU,影響,孟子の民本主義を敷衍し専制を批判した（マイペディア「明夷待訪録」）,W-477,1663,確定,It extended Mencius's people-as-root thought to criticize autocracy.
+DAI_ZHEN,LI_QI,批判,宋儒の理気哲学に反対し、気の哲学を説いた（マイペディア「戴震」）,W-477,1777,推定,He opposed the Song Confucians' li–qi philosophy and taught a philosophy of qi.
+DAI_ZHEN,HU_SHI,影響,胡適は『戴東原の哲学』（1925）で戴震を論じた（世界大百科「胡適」）,W-477,1925,推定,Hu Shi discussed Dai Zhen in The Philosophy of Dai Dongyuan (1925).
+DEWEY,HU_SHI,師弟,コロンビア大学でデューイに師事（マイペディア「胡適」）,W-477,1915,推定,He studied under Dewey at Columbia.
+HU_SHI,ZHONGGUO_ZHEXUESHI_DAGANG,著述,胡適の著（上巻のみ刊）,W-477,1919,推定,Hu Shi's work (only the first volume appeared).
+HU_SHI,PRAGMATISM,帰属,デューイのプラグマティズムを学び、改良的立場を取った（ニッポニカ・世界大百科「胡適」）,W-477,1919,推定,He learned Dewey's pragmatism and took a reformist stance.
+DEWEY,FENG_YOULAN,師弟,コロンビア大学でデューイの指導のもと哲学博士号を取得（ニッポニカ「馮友蘭」）,W-477,1923,推定,He earned his PhD at Columbia under Dewey's supervision.
+FENG_YOULAN,FENG_HISTORY,著述,中国人による初の『中国哲学史』（1934）を完成（ブリタニカ「馮友蘭」）,W-477,1934,確定,He completed the first History of Chinese Philosophy by a Chinese scholar (1934).
+FENG_YOULAN,NEW_CONFUCIANISM,帰属,新儒家の第1世代に数えられる（マイペディア「新儒家」）,W-477,1939,推定,Counted among the first generation of New Confucians.
+XIONG_SHILI,NEW_CONFUCIANISM,帰属,新儒家の第1世代に数えられる（マイペディア「新儒家」）,W-477,1932,推定,Counted among the first generation of New Confucians.
+XIONG_SHILI,XIN_WEISHI_LUN,著述,易を基礎に宋明理学と唯識論を融合した新唯識論を唱えた（世界大百科「熊十力」）,W-477,1932,推定,On the basis of the Yijing he propounded a new Yogācāra fusing Song–Ming learning and Yogācāra.
+VIJNAPTIMATRATA,XIN_WEISHI_LUN,影響,北京大学で唯識論を講じ、それを宋明理学と融合して新唯識論とした（世界大百科「熊十力」）,W-477,1932,推定,He lectured on Yogācāra at Peking University and fused it with Song–Ming learning into his new theory.
+XIONG_SHILI,MOU_ZONGSAN,影響,北京大学在学中に熊十力と出会い、その影響を大いに受けた（Wikipedia ja「牟宗三」）,W-477,1932,推定,As a Peking University student he met Xiong Shili and was deeply influenced by him.
+MOU_ZONGSAN,NEW_CONFUCIANISM,帰属,第2世代の唐君毅・牟宗三らが1958年に連名で宣言を出した（マイペディア「新儒家」）,W-477,1958,確定,"In 1958 the second generation, including Tang Junyi and Mou Zongsan, issued a joint declaration."
+KANT,MOU_ZONGSAN,影響,中国哲学とカント思想を専門とし、中期以降カント解釈で大きな転回を見せた（マイペディア・Wikipedia ja「牟宗三」）,W-477,1975,推定,"He specialized in Chinese philosophy and Kant, and from his middle period took a major turn in interpreting Kant."
+CONFUCIANISM,NEW_CONFUCIANISM,系譜,辛亥革命以降、儒学を中心に伝統思想の再評価を試みた潮流（マイペディア「新儒家」）,W-477,1958,推定,"A current that, after 1911, sought to re-evaluate traditional thought centered on Confucianism."
+TIANTAI,HONEN,影響,法然ははじめ比叡山で天台宗の教学を学んだ,W-477,1150,推定,Hōnen first studied Tendai doctrine on Mount Hiei.
+NAKAE_CHOMIN,MINYAKU_YAKUGE,著述,仏学塾から刊行した『社会契約論』の漢文訳,W-477,1882,確定,"His classical-Chinese translation of the Social Contract, published by his French-learning school."
+HEIDEGGER,NISHITANI_KEIJI,師弟,1937年からフライブルクに留学し、ハイデッガーに師事した,W-477,1937,確定,From 1937 he studied in Freiburg under Heidegger.
+WATSUJI_TETSURO,FUDO,著述,欧州留学中の着想をまとめ、1935年に初刊,W-477,1935,確定,"Drawing on ideas from his European stay, first published in 1935."
+HEIDEGGER,FUDO,影響,『風土』は1927年刊の『存在と時間』に示唆を受け、空間から人間を考察した,W-477,1935,確定,Fūdo was prompted by Being and Time (1927) and examined the human being through space.
+DAI_ZHEN,MENGZI_ZIYI_SHUZHENG,著述,晩年の主著,W-477,1777,推定,His late masterwork.
+MENCIUS,MENGZI_ZIYI_SHUZHENG,影響,『孟子』に対する訓詁という体裁をとる,W-477,1777,確定,It takes the form of a philological commentary on the Mencius.
+THE_SOCIAL_CONTRACT,MINYAKU_YAKUGE,影響,ルソー『社会契約論』を中江兆民が漢文に訳したものが『民約訳解』（1882年刊）。原典から訳書への影響として結ぶ（W-477主版の保留メモが示した接続）。,W-477,1882,確定,Min'yaku Yakuge (1882) is Nakae Chōmin's Classical Chinese translation of Rousseau's Social Contract; linked as influence from the original to the translation.
