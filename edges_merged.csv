@@ -1,95 +1,95 @@
 始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
-THALES,SOCRATES,影響,イオニア自然哲学の「根源を問う」姿勢がアテナイに伝わり、問いの対象が自然から人間へ転じる土壌になった,手動,-440,推定,Ionian natural philosophy reached Athens and prepared Socrates' turn from nature to human beings.
-SOCRATES,PLATO,師弟,プラトンはソクラテスの弟子,手動,-407,推定,Plato was Socrates' pupil.
-PLATO,ARISTOTLE,師弟,アリストテレスはアカデメイアでプラトンに学んだ,手動,-367,確定,Aristotle studied under Plato at the Academy.
-PLATO,REPUBLIC,著述,プラトンの対話篇の主著,手動,-375,推定,Plato's masterwork in dialogue form.
-PLATO,THEORY_OF_FORMS,提唱,イデア論の提唱者,手動,-380,推定,Plato proposed the theory of Forms.
-ARISTOTLE,METAPHYSICS,著述,アリストテレスの講義録,手動,-330,推定,Aristotle's lectures.
-ARISTOTLE,NICOMACHEAN_ETHICS,著述,アリストテレスの倫理学の講義録,手動,-340,推定,Aristotle's lectures on ethics.
-ARISTOTLE,FOUR_CAUSES,提唱,四原因説の提唱者,手動,-350,推定,Aristotle proposed the four causes.
-ARISTOTLE,THEORY_OF_FORMS,批判,『形而上学』で師のイデア論を批判した,手動,-335,推定,"In the Metaphysics, Aristotle criticized his teacher's theory of Forms."
-PYTHAGORAS,PLATO,影響,ピタゴラス教団の数の思想は『ティマイオス』などプラトン後期の対話篇に色濃い,手動,-380,推定,Pythagorean thought on number colors Plato's later dialogues such as the Timaeus.
-HERACLITUS,PARMENIDES,対立,万物流転と不変の存在という、古代哲学の最初の大きな対立,手動,-480,推定,The first great opposition of ancient philosophy: universal flux against unchanging being.
-EPICURUS,EPICUREANISM,提唱,庭園の学派の創始者,手動,-307,推定,Founder of the school of the Garden.
-ZENO_OF_CITIUM,STOICISM,提唱,ストア派の創始者,手動,-301,推定,Founder of the Stoic school.
-AUGUSTINE,SCHOLASTICISM,影響,スコラ学の方法はアウグスティヌスの権威と理性への姿勢を引き継いだ,手動,1100,推定,The scholastic method inherited Augustine's stance toward authority and reason.
-AUGUSTINE,AQUINAS,影響,アクィナスは『神学大全』でアウグスティヌスを繰り返し引く,手動,1250,推定,Aquinas cites Augustine repeatedly throughout the Summa Theologica.
-ARISTOTLE,AQUINAS,影響,アクィナスの神学はアリストテレスの形而上学の上に築かれた,手動,1250,推定,Aquinas's theology was built upon Aristotle's metaphysics.
-AQUINAS,SUMMA_THEOLOGICA,著述,アクィナスの主著,手動,1265,推定,Aquinas's masterwork.
-AQUINAS,SCHOLASTICISM,帰属,スコラ学の完成者とされる,手動,1250,推定,Regarded as the completer of Scholasticism.
-DESCARTES,DISCOURSE_ON_METHOD,著述,デカルトの主著,手動,1637,確定,Descartes' masterwork.
-DESCARTES,COGITO,提唱,方法的懐疑の到達点として提示した,手動,1637,確定,Presented as the destination of methodical doubt.
-DESCARTES,RATIONALISM,提唱,合理主義の創始者とされる,手動,1637,推定,Regarded as the founder of rationalism.
-DESCARTES,INNATE_IDEAS,提唱,『省察』で生得観念を主張した,手動,1641,推定,Descartes asserted innate ideas in the Meditations.
-DESCARTES,SCHOLASTICISM,批判,『方法序説』はスコラ学の方法への決別宣言である,手動,1637,確定,The Discourse is a declaration of break with the scholastic method.
-DESCARTES,SPINOZA,影響,スピノザの哲学はデカルトの体系への応答から出発した,手動,1677,推定,Spinoza's philosophy starts as a response to Descartes' system.
-SPINOZA,ETHICS_SPINOZA,著述,スピノザの主著,手動,1677,確定,Spinoza's masterwork.
-SPINOZA,RATIONALISM,帰属,合理主義の代表的哲学者,手動,1677,推定,A representative philosopher of rationalism.
-LEIBNIZ,MONAD,提唱,『モナドロジー』で提示した,手動,1714,確定,Presented in the Monadology.
-LEIBNIZ,RATIONALISM,帰属,合理主義の代表的哲学者,手動,1686,推定,A representative philosopher of rationalism.
-LEIBNIZ,LOCKE,批判,『人間知性論新論』はロック『人間知性論』への逐条の反論である,手動,1704,推定,The New Essays are a point-by-point rebuttal of Locke's Essay.
-LOCKE,ESSAY_HUMAN_UNDERSTANDING,著述,ロックの主著,手動,1689,確定,Locke's masterwork.
-LOCKE,TABULA_RASA,提唱,『人間知性論』で心を白紙に喩えた,手動,1689,確定,"In the Essay, Locke compared the mind to a blank slate."
-LOCKE,EMPIRICISM,提唱,経験論の創始者とされる,手動,1689,推定,Regarded as the founder of empiricism.
-LOCKE,INNATE_IDEAS,批判,『人間知性論』第1巻は生得観念への反論に充てられた,手動,1689,確定,Book I of the Essay is devoted to refuting innate ideas.
-LOCKE,BERKELEY,影響,バークリの観念論はロックの経験論の徹底から生まれた,手動,1710,推定,Berkeley's idealism arose from carrying Locke's empiricism through.
-LOCKE,HUME,影響,ヒュームはロックの経験論を継承し、懐疑へ推し進めた,手動,1739,推定,Hume inherited Locke's empiricism and pushed it toward skepticism.
-BERKELEY,EMPIRICISM,帰属,経験論の代表的哲学者,手動,1710,推定,A representative philosopher of empiricism.
-HUME,EMPIRICISM,帰属,経験論の代表的哲学者,手動,1739,推定,A representative philosopher of empiricism.
-RATIONALISM,EMPIRICISM,対立,知識の源泉を理性と経験のどちらに置くかという近世哲学の主軸の対立,手動,1689,推定,The central early-modern opposition over whether the source of knowledge is reason or experience.
-HUME,KANT,影響,カントは『プロレゴーメナ』で、ヒュームが自分を独断のまどろみから目覚めさせたと記した,手動,1781,推定,Kant wrote in the Prolegomena that Hume awoke him from his dogmatic slumber.
-KANT,CRITIQUE_OF_PURE_REASON,著述,カントの主著,手動,1781,確定,Kant's masterwork.
-KANT,CATEGORIES_KANT,提唱,『純粋理性批判』で悟性の純粋概念として提示した,手動,1781,確定,Presented in the Critique as the pure concepts of the understanding.
-KANT,GERMAN_IDEALISM,提唱,ドイツ観念論の出発点,手動,1781,推定,The starting point of German idealism.
-KANT,EMPIRICISM,批判,経験だけでは必然的な知識は基礎づけられないとした,手動,1781,推定,Kant held that experience alone cannot ground necessary knowledge.
-KANT,RATIONALISM,批判,独断論として従来の合理主義的形而上学を批判した,手動,1781,推定,Kant criticized traditional rationalist metaphysics as dogmatism.
-KANT,HEGEL,影響,ヘーゲルの観念論はカントの批判哲学を乗り越える試みから始まった,手動,1807,推定,Hegel's idealism began as an attempt to overcome Kant's critical philosophy.
-HEGEL,GERMAN_IDEALISM,帰属,ドイツ観念論の完成者とされる,手動,1807,推定,Regarded as the completer of German idealism.
-HEGEL,DIALECTIC,提唱,弁証法を精神と歴史の運動の論理として体系化した,手動,1807,推定,Hegel systematized dialectic as the logic of the movement of spirit and history.
-HEGEL,MARX,影響,マルクスはヘーゲルの弁証法を唯物論へ転回させた,手動,1867,推定,Marx turned Hegel's dialectic into materialism.
-MARX,DAS_KAPITAL,著述,マルクスの主著,手動,1867,確定,Marx's masterwork.
-MARX,GERMAN_IDEALISM,批判,『ドイツ・イデオロギー』でドイツ観念論を批判した,手動,1846,推定,"In The German Ideology, Marx criticized German idealism."
-MILL,UTILITARIANISM,提唱,『功利主義』でベンサムの原理を擁護し発展させた,手動,1863,確定,"In Utilitarianism, Mill defended and developed Bentham's principle."
-NIETZSCHE,ZARATHUSTRA,著述,ニーチェの代表作,手動,1883,確定,Nietzsche's representative work.
-NIETZSCHE,WILL_TO_POWER,提唱,後期の思索の中心概念,手動,1883,推定,The central concept of Nietzsche's later thought.
-NIETZSCHE,THEORY_OF_FORMS,批判,『偶像の黄昏』でプラトン主義を頽廃として批判した,手動,1888,推定,"In Twilight of the Idols, Nietzsche criticized Platonism as decadence."
-KIERKEGAARD,EXISTENTIALISM,影響,20世紀の実存主義はキルケゴールを先駆として仰いだ,手動,1943,推定,Twentieth-century existentialism looked back to Kierkegaard as its forerunner.
-HUSSERL,PHENOMENOLOGY,提唱,『論理学研究』で現象学を創始した,手動,1900,確定,Husserl founded phenomenology in the Logical Investigations.
-HUSSERL,HEIDEGGER,師弟,ハイデガーはフッサールの助手を務めた弟子,手動,1920,推定,Heidegger was Husserl's pupil and assistant.
-HEIDEGGER,SARTRE,影響,『存在と無』は『存在と時間』の強い影響のもとで書かれた,手動,1943,推定,Being and Nothingness was written under the strong influence of Being and Time.
-SARTRE,EXISTENTIALISM,帰属,戦後実存主義の代表者,手動,1943,推定,The representative of postwar existentialism.
-WITTGENSTEIN,LANGUAGE_GAME,提唱,『哲学探究』で提示した後期の中心概念,手動,1953,確定,"The central concept of the later philosophy, presented in the Philosophical Investigations."
-BUDDHA,PRATITYA_SAMUTPADA,提唱,縁起の説法は仏教教理の中心,手動,-500,推定,The teaching of dependent origination is the center of Buddhist doctrine.
-PRATITYA_SAMUTPADA,SUNYATA,系譜,ナーガールジュナは縁起を「自性の空」へと推し進めた,手動,200,推定,Nagarjuna pushed dependent origination forward into the emptiness of self-nature.
-NAGARJUNA,SUNYATA,提唱,『中論』で空を論理として確立した,手動,200,推定,"In the Mūlamadhyamakakārikā, Nagarjuna established emptiness as logic."
-CONFUCIUS,REN,提唱,仁は孔子の説く最高の徳,手動,-500,推定,Ren is the highest virtue in Confucius's teaching.
-CONFUCIUS,CONFUCIANISM,提唱,儒家の祖,手動,-500,推定,Founder of the Confucian school.
-ANALECTS,CONFUCIANISM,帰属,儒家の根本経典,手動,-479,推定,The foundational classic of the Confucian school.
-MENCIUS,CONFUCIANISM,帰属,儒家の代表的思想家,手動,-300,推定,A representative thinker of the Confucian school.
-MENCIUS,XING_SHAN,提唱,性善説の提唱者,手動,-300,推定,Proponent of the doctrine of the goodness of human nature.
-MENCIUS,MOJIA,批判,『孟子』は墨家の兼愛を「無父」として激しく批判した,手動,-300,推定,The Mencius fiercely criticized Mohist universal love as 'fatherlessness'.
-XUNZI,CONFUCIANISM,帰属,儒家の代表的思想家,手動,-250,推定,A representative thinker of the Confucian school.
-XUNZI,XING_E,提唱,性悪説の提唱者,手動,-250,推定,Proponent of the doctrine of the badness of human nature.
-XING_SHAN,XING_E,対立,人間の性をめぐる儒家内部の古典的対立,手動,-250,推定,The classic opposition within the Confucian school over human nature.
-MENCIUS,ZHU_XI,影響,朱子は孟子を四書のひとつに据え、その学を正統とした,手動,1175,推定,Zhu Xi placed Mencius among the Four Books and made its teaching orthodox.
-ZHU_XI,CONFUCIANISM,帰属,儒学（宋学）の大成者,手動,1175,推定,The great completer of Confucian learning (Song learning).
-ZHU_XI,LI_QI,提唱,理気論の体系化,手動,1200,推定,Zhu Xi systematized the theory of li and qi.
-WANG_YANGMING,CONFUCIANISM,帰属,儒家（陽明学）の思想家,手動,1508,推定,A Confucian thinker (the Yangming school).
-WANG_YANGMING,ZHI_XING_HE_YI,提唱,龍場の悟り以降に唱えた中心の説,手動,1508,推定,"His central doctrine, taught after the enlightenment at Longchang."
-WANG_YANGMING,LI_QI,批判,朱子の理気論に対し「心即理」を対置した,手動,1508,推定,"Against Zhu Xi's theory of li and qi, Wang set 'mind is principle'."
-LAOZI,WU_WEI,提唱,無為自然の提唱者と伝わる,手動,-400,推定,Traditionally the proponent of wu wei.
-LAOZI,TAO_TE_CHING,著述,老子の作と伝えられる（成立には諸説ある）,手動,-400,推定,"Traditionally attributed to Laozi, though its formation is debated."
-LAOZI,TAOISM_SCHOOL,提唱,道家の祖と伝わる,手動,-400,推定,Traditionally the founder of the Daoist school.
-ZHUANGZI,TAOISM_SCHOOL,帰属,道家の代表的思想家,手動,-300,推定,A representative thinker of the Daoist school.
-CONFUCIANISM,TAOISM_SCHOOL,対立,秩序と作為をめぐる戦国時代の主軸の対立,手動,-300,推定,The central Warring States opposition over order and artifice.
-MOZI,JIAN_AI,提唱,兼愛の提唱者,手動,-430,推定,Proponent of universal love.
-MOZI,MOJIA,提唱,墨家の創始者,手動,-430,推定,Founder of the Mohist school.
-CONFUCIANISM,MOJIA,対立,儒家と墨家は戦国時代の二大顕学として競合した,手動,-300,推定,Confucians and Mohists competed as the two great schools of the Warring States period.
-KUKAI,SOKUSHIN_JOBUTSU,提唱,『即身成仏義』で体系的に説いた,手動,816,推定,Kūkai expounded it systematically in the Sokushinjobutsugi.
-DOGEN,SHOBOGENZO,著述,道元の主著,手動,1231,推定,Dōgen's masterwork.
-NISHIDA_KITARO,ZETTAI_MU,提唱,論文「場所」で絶対無の哲学を提示した,手動,1926,推定,Nishida presented the philosophy of absolute nothingness in his essay 'Place'.
-DOGEN,NISHIDA_KITARO,影響,西田哲学は禅の経験と道元の思想を重要な土台とした,手動,1926,推定,Nishida's philosophy took Zen experience and Dōgen's thought as an important foundation.
-SUNYATA,ZETTAI_MU,影響,空の思想は大乗仏教の東伝を経て、西田の絶対無の遠い源流になった,手動,1926,推定,"Through the eastward transmission of Mahayana Buddhism, emptiness became a distant source of Nishida's absolute nothingness."
+THALES,SOCRATES,影響,イオニア自然哲学の「根源を問う」姿勢がアテナイに伝わり、問いの対象が自然から人間へ転じる土壌になった,,-440,推定,Ionian natural philosophy reached Athens and prepared Socrates' turn from nature to human beings.
+SOCRATES,PLATO,師弟,プラトンはソクラテスの弟子,,-407,推定,Plato was Socrates' pupil.
+PLATO,ARISTOTLE,師弟,アリストテレスはアカデメイアでプラトンに学んだ,,-367,確定,Aristotle studied under Plato at the Academy.
+PLATO,REPUBLIC,著述,プラトンの対話篇の主著,,-375,推定,Plato's masterwork in dialogue form.
+PLATO,THEORY_OF_FORMS,提唱,イデア論の提唱者,,-380,推定,Plato proposed the theory of Forms.
+ARISTOTLE,METAPHYSICS,著述,アリストテレスの講義録,,-330,推定,Aristotle's lectures.
+ARISTOTLE,NICOMACHEAN_ETHICS,著述,アリストテレスの倫理学の講義録,,-340,推定,Aristotle's lectures on ethics.
+ARISTOTLE,FOUR_CAUSES,提唱,四原因説の提唱者,,-350,推定,Aristotle proposed the four causes.
+ARISTOTLE,THEORY_OF_FORMS,批判,『形而上学』で師のイデア論を批判した,,-335,推定,"In the Metaphysics, Aristotle criticized his teacher's theory of Forms."
+PYTHAGORAS,PLATO,影響,ピタゴラス教団の数の思想は『ティマイオス』などプラトン後期の対話篇に色濃い,,-380,推定,Pythagorean thought on number colors Plato's later dialogues such as the Timaeus.
+HERACLITUS,PARMENIDES,対立,万物流転と不変の存在という、古代哲学の最初の大きな対立,,-480,推定,The first great opposition of ancient philosophy: universal flux against unchanging being.
+EPICURUS,EPICUREANISM,提唱,庭園の学派の創始者,,-307,推定,Founder of the school of the Garden.
+ZENO_OF_CITIUM,STOICISM,提唱,ストア派の創始者,,-301,推定,Founder of the Stoic school.
+AUGUSTINE,SCHOLASTICISM,影響,スコラ学の方法はアウグスティヌスの権威と理性への姿勢を引き継いだ,,1100,推定,The scholastic method inherited Augustine's stance toward authority and reason.
+AUGUSTINE,AQUINAS,影響,アクィナスは『神学大全』でアウグスティヌスを繰り返し引く,,1250,推定,Aquinas cites Augustine repeatedly throughout the Summa Theologica.
+ARISTOTLE,AQUINAS,影響,アクィナスの神学はアリストテレスの形而上学の上に築かれた,,1250,推定,Aquinas's theology was built upon Aristotle's metaphysics.
+AQUINAS,SUMMA_THEOLOGICA,著述,アクィナスの主著,,1265,推定,Aquinas's masterwork.
+AQUINAS,SCHOLASTICISM,帰属,スコラ学の完成者とされる,,1250,推定,Regarded as the completer of Scholasticism.
+DESCARTES,DISCOURSE_ON_METHOD,著述,デカルトの主著,,1637,確定,Descartes' masterwork.
+DESCARTES,COGITO,提唱,方法的懐疑の到達点として提示した,,1637,確定,Presented as the destination of methodical doubt.
+DESCARTES,RATIONALISM,提唱,合理主義の創始者とされる,,1637,推定,Regarded as the founder of rationalism.
+DESCARTES,INNATE_IDEAS,提唱,『省察』で生得観念を主張した,,1641,推定,Descartes asserted innate ideas in the Meditations.
+DESCARTES,SCHOLASTICISM,批判,『方法序説』はスコラ学の方法への決別宣言である,,1637,確定,The Discourse is a declaration of break with the scholastic method.
+DESCARTES,SPINOZA,影響,スピノザの哲学はデカルトの体系への応答から出発した,,1677,推定,Spinoza's philosophy starts as a response to Descartes' system.
+SPINOZA,ETHICS_SPINOZA,著述,スピノザの主著,,1677,確定,Spinoza's masterwork.
+SPINOZA,RATIONALISM,帰属,合理主義の代表的哲学者,,1677,推定,A representative philosopher of rationalism.
+LEIBNIZ,MONAD,提唱,『モナドロジー』で提示した,,1714,確定,Presented in the Monadology.
+LEIBNIZ,RATIONALISM,帰属,合理主義の代表的哲学者,,1686,推定,A representative philosopher of rationalism.
+LEIBNIZ,LOCKE,批判,『人間知性論新論』はロック『人間知性論』への逐条の反論である,,1704,推定,The New Essays are a point-by-point rebuttal of Locke's Essay.
+LOCKE,ESSAY_HUMAN_UNDERSTANDING,著述,ロックの主著,,1689,確定,Locke's masterwork.
+LOCKE,TABULA_RASA,提唱,『人間知性論』で心を白紙に喩えた,,1689,確定,"In the Essay, Locke compared the mind to a blank slate."
+LOCKE,EMPIRICISM,提唱,経験論の創始者とされる,,1689,推定,Regarded as the founder of empiricism.
+LOCKE,INNATE_IDEAS,批判,『人間知性論』第1巻は生得観念への反論に充てられた,,1689,確定,Book I of the Essay is devoted to refuting innate ideas.
+LOCKE,BERKELEY,影響,バークリの観念論はロックの経験論の徹底から生まれた,,1710,推定,Berkeley's idealism arose from carrying Locke's empiricism through.
+LOCKE,HUME,影響,ヒュームはロックの経験論を継承し、懐疑へ推し進めた,,1739,推定,Hume inherited Locke's empiricism and pushed it toward skepticism.
+BERKELEY,EMPIRICISM,帰属,経験論の代表的哲学者,,1710,推定,A representative philosopher of empiricism.
+HUME,EMPIRICISM,帰属,経験論の代表的哲学者,,1739,推定,A representative philosopher of empiricism.
+RATIONALISM,EMPIRICISM,対立,知識の源泉を理性と経験のどちらに置くかという近世哲学の主軸の対立,,1689,推定,The central early-modern opposition over whether the source of knowledge is reason or experience.
+HUME,KANT,影響,カントは『プロレゴーメナ』で、ヒュームが自分を独断のまどろみから目覚めさせたと記した,,1781,推定,Kant wrote in the Prolegomena that Hume awoke him from his dogmatic slumber.
+KANT,CRITIQUE_OF_PURE_REASON,著述,カントの主著,,1781,確定,Kant's masterwork.
+KANT,CATEGORIES_KANT,提唱,『純粋理性批判』で悟性の純粋概念として提示した,,1781,確定,Presented in the Critique as the pure concepts of the understanding.
+KANT,GERMAN_IDEALISM,提唱,ドイツ観念論の出発点,,1781,推定,The starting point of German idealism.
+KANT,EMPIRICISM,批判,経験だけでは必然的な知識は基礎づけられないとした,,1781,推定,Kant held that experience alone cannot ground necessary knowledge.
+KANT,RATIONALISM,批判,独断論として従来の合理主義的形而上学を批判した,,1781,推定,Kant criticized traditional rationalist metaphysics as dogmatism.
+KANT,HEGEL,影響,ヘーゲルの観念論はカントの批判哲学を乗り越える試みから始まった,,1807,推定,Hegel's idealism began as an attempt to overcome Kant's critical philosophy.
+HEGEL,GERMAN_IDEALISM,帰属,ドイツ観念論の完成者とされる,,1807,推定,Regarded as the completer of German idealism.
+HEGEL,DIALECTIC,提唱,弁証法を精神と歴史の運動の論理として体系化した,,1807,推定,Hegel systematized dialectic as the logic of the movement of spirit and history.
+HEGEL,MARX,影響,マルクスはヘーゲルの弁証法を唯物論へ転回させた,,1867,推定,Marx turned Hegel's dialectic into materialism.
+MARX,DAS_KAPITAL,著述,マルクスの主著,,1867,確定,Marx's masterwork.
+MARX,GERMAN_IDEALISM,批判,『ドイツ・イデオロギー』でドイツ観念論を批判した,,1846,推定,"In The German Ideology, Marx criticized German idealism."
+MILL,UTILITARIANISM,提唱,『功利主義』でベンサムの原理を擁護し発展させた,,1863,確定,"In Utilitarianism, Mill defended and developed Bentham's principle."
+NIETZSCHE,ZARATHUSTRA,著述,ニーチェの代表作,,1883,確定,Nietzsche's representative work.
+NIETZSCHE,WILL_TO_POWER,提唱,後期の思索の中心概念,,1883,推定,The central concept of Nietzsche's later thought.
+NIETZSCHE,THEORY_OF_FORMS,批判,『偶像の黄昏』でプラトン主義を頽廃として批判した,,1888,推定,"In Twilight of the Idols, Nietzsche criticized Platonism as decadence."
+KIERKEGAARD,EXISTENTIALISM,影響,20世紀の実存主義はキルケゴールを先駆として仰いだ,,1943,推定,Twentieth-century existentialism looked back to Kierkegaard as its forerunner.
+HUSSERL,PHENOMENOLOGY,提唱,『論理学研究』で現象学を創始した,,1900,確定,Husserl founded phenomenology in the Logical Investigations.
+HUSSERL,HEIDEGGER,師弟,ハイデガーはフッサールの助手を務めた弟子,,1920,推定,Heidegger was Husserl's pupil and assistant.
+HEIDEGGER,SARTRE,影響,『存在と無』は『存在と時間』の強い影響のもとで書かれた,,1943,推定,Being and Nothingness was written under the strong influence of Being and Time.
+SARTRE,EXISTENTIALISM,帰属,戦後実存主義の代表者,,1943,推定,The representative of postwar existentialism.
+WITTGENSTEIN,LANGUAGE_GAME,提唱,『哲学探究』で提示した後期の中心概念,,1953,確定,"The central concept of the later philosophy, presented in the Philosophical Investigations."
+BUDDHA,PRATITYA_SAMUTPADA,提唱,縁起の説法は仏教教理の中心,,-500,推定,The teaching of dependent origination is the center of Buddhist doctrine.
+PRATITYA_SAMUTPADA,SUNYATA,系譜,ナーガールジュナは縁起を「自性の空」へと推し進めた,,200,推定,Nagarjuna pushed dependent origination forward into the emptiness of self-nature.
+NAGARJUNA,SUNYATA,提唱,『中論』で空を論理として確立した,,200,推定,"In the Mūlamadhyamakakārikā, Nagarjuna established emptiness as logic."
+CONFUCIUS,REN,提唱,仁は孔子の説く最高の徳,,-500,推定,Ren is the highest virtue in Confucius's teaching.
+CONFUCIUS,CONFUCIANISM,提唱,儒家の祖,,-500,推定,Founder of the Confucian school.
+ANALECTS,CONFUCIANISM,帰属,儒家の根本経典,,-479,推定,The foundational classic of the Confucian school.
+MENCIUS,CONFUCIANISM,帰属,儒家の代表的思想家,,-300,推定,A representative thinker of the Confucian school.
+MENCIUS,XING_SHAN,提唱,性善説の提唱者,,-300,推定,Proponent of the doctrine of the goodness of human nature.
+MENCIUS,MOJIA,批判,『孟子』は墨家の兼愛を「無父」として激しく批判した,,-300,推定,The Mencius fiercely criticized Mohist universal love as 'fatherlessness'.
+XUNZI,CONFUCIANISM,帰属,儒家の代表的思想家,,-250,推定,A representative thinker of the Confucian school.
+XUNZI,XING_E,提唱,性悪説の提唱者,,-250,推定,Proponent of the doctrine of the badness of human nature.
+XING_SHAN,XING_E,対立,人間の性をめぐる儒家内部の古典的対立,,-250,推定,The classic opposition within the Confucian school over human nature.
+MENCIUS,ZHU_XI,影響,朱子は孟子を四書のひとつに据え、その学を正統とした,,1175,推定,Zhu Xi placed Mencius among the Four Books and made its teaching orthodox.
+ZHU_XI,CONFUCIANISM,帰属,儒学（宋学）の大成者,,1175,推定,The great completer of Confucian learning (Song learning).
+ZHU_XI,LI_QI,提唱,理気論の体系化,,1200,推定,Zhu Xi systematized the theory of li and qi.
+WANG_YANGMING,CONFUCIANISM,帰属,儒家（陽明学）の思想家,,1508,推定,A Confucian thinker (the Yangming school).
+WANG_YANGMING,ZHI_XING_HE_YI,提唱,龍場の悟り以降に唱えた中心の説,,1508,推定,"His central doctrine, taught after the enlightenment at Longchang."
+WANG_YANGMING,LI_QI,批判,朱子の理気論に対し「心即理」を対置した,,1508,推定,"Against Zhu Xi's theory of li and qi, Wang set 'mind is principle'."
+LAOZI,WU_WEI,提唱,無為自然の提唱者と伝わる,,-400,推定,Traditionally the proponent of wu wei.
+LAOZI,TAO_TE_CHING,著述,老子の作と伝えられる（成立には諸説ある）,,-400,推定,"Traditionally attributed to Laozi, though its formation is debated."
+LAOZI,TAOISM_SCHOOL,提唱,道家の祖と伝わる,,-400,推定,Traditionally the founder of the Daoist school.
+ZHUANGZI,TAOISM_SCHOOL,帰属,道家の代表的思想家,,-300,推定,A representative thinker of the Daoist school.
+CONFUCIANISM,TAOISM_SCHOOL,対立,秩序と作為をめぐる戦国時代の主軸の対立,,-300,推定,The central Warring States opposition over order and artifice.
+MOZI,JIAN_AI,提唱,兼愛の提唱者,,-430,推定,Proponent of universal love.
+MOZI,MOJIA,提唱,墨家の創始者,,-430,推定,Founder of the Mohist school.
+CONFUCIANISM,MOJIA,対立,儒家と墨家は戦国時代の二大顕学として競合した,,-300,推定,Confucians and Mohists competed as the two great schools of the Warring States period.
+KUKAI,SOKUSHIN_JOBUTSU,提唱,『即身成仏義』で体系的に説いた,,816,推定,Kūkai expounded it systematically in the Sokushinjobutsugi.
+DOGEN,SHOBOGENZO,著述,道元の主著,,1231,推定,Dōgen's masterwork.
+NISHIDA_KITARO,ZETTAI_MU,提唱,論文「場所」で絶対無の哲学を提示した,,1926,推定,Nishida presented the philosophy of absolute nothingness in his essay 'Place'.
+DOGEN,NISHIDA_KITARO,影響,西田哲学は禅の経験と道元の思想を重要な土台とした,,1926,推定,Nishida's philosophy took Zen experience and Dōgen's thought as an important foundation.
+SUNYATA,ZETTAI_MU,影響,空の思想は大乗仏教の東伝を経て、西田の絶対無の遠い源流になった,,1926,推定,"Through the eastward transmission of Mahayana Buddhism, emptiness became a distant source of Nishida's absolute nothingness."
 PROTAGORAS,SOPHISTS,帰属,代表的ソフィスト（プラトン『プロタゴラス』）,W-457,-450,推定,A leading sophist (Plato's Protagoras).
 GORGIAS,SOPHISTS,帰属,代表的ソフィスト（プラトン『ゴルギアス』）,W-457,-450,推定,A leading sophist (Plato's Gorgias).
 PARMENIDES,GORGIAS,批判,ゴルギアスは『非有について』でパルメニデスの「有」の論証を逆手に取り、批判・パロディ化した,W-457,-440,推定,"In On Non-Being, Gorgias turned Parmenides' argument for being against itself, in critique and parody."
