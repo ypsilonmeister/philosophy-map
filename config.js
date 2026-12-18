@@ -1,5 +1,7 @@
 // 思想と哲学の関連地図の設定: 色・線種・文案・ラベルはここに寄せ、描画エンジンは engine/ (map-engine) が持つ。
 export const PLAY_STEP = 25; // 約2600年の幅に合わせた歩幅
+// 背景の質感: 問いの灯火（暗い地に灯りの滲みと小さな光点、Issue #12）
+export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.05, tile: 256 };
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '帰属'; // ガイド表示で文字色を落とす種別
 
