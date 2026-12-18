@@ -2,6 +2,8 @@
 export const PLAY_STEP = 25; // 約2600年の幅に合わせた歩幅
 // 背景の質感: 問いの灯火（暗い地に灯りの滲みと小さな光点、Issue #12）
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
+// 地図側 UI CSS 上書き: UI の色を問いの灯火（琥珀・金）に寄せる（Issue #49）
+export const UI_CSS = 'ui.css';
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '帰属'; // ガイド表示で文字色を落とす種別
 
