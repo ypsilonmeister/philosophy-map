@@ -402,3 +402,54 @@ AMBEDKAR,ANNIHILATION_CASTE,著述,刊行された未実施講演,W-567,1936,確
 AMBEDKAR,BUDDHA_AND_DHAMMA,著述,死後刊,W-567,1957,確定,Published posthumously.
 BUDDHA,BUDDHA_AND_DHAMMA,影響,ブッダの生涯と教説を典拠に再構成。直接伝授を主張しない,W-567,1957,確定,A reconstruction based on the Buddha’s life and teachings; no claim of direct transmission.
 GANDHI,ANNIHILATION_CASTE,批判,1936年 Harijan で同書を論評。人物間ではなく、人物から批判対象の著作へ接続,W-567,1936,確定,"Gandhi reviewed the work in Harijan in 1936; the line runs from the person to the criticised work, not person to person."
+DUNS_SCOTUS,SCHOLASTICISM,帰属,フランシスコ会を代表する後期スコラ学者。,W-566,1300,推定,A leading late scholastic of the Franciscan order.
+DUNS_SCOTUS,HAECCEITAS,提唱,個体化原理として「このもの性」を導入。,W-566,1300,推定,He introduced haecceity as the principle of individuation.
+HAECCEITAS,PROBLEM_OF_UNIVERSALS,系譜,普遍論争の中で個別者の実在根拠を明確化。,W-566,1300,推定,"Within the problem of universals, it clarified the ground of individual being."
+DUNS_SCOTUS,AQUINAS,批判,スコトゥスはトマスの存在の類比や主知主義を批判し主意主義・存在の一義性を展開。,W-566,1300,推定,"Scotus criticised Aquinas on the analogy of being and intellectualism, developing voluntarism and the univocity of being."
+DUNS_SCOTUS,WILLIAM_OF_OCKHAM,影響,同じフランシスコ会としてオッカムの唯名論・主意主義の出発点となった（オッカムがスコトゥスの実在論を批判的に継承）。,W-566,1320,推定,"Within the same Franciscan order, he became the starting point of Ockham’s nominalism and voluntarism (Ockham critically inherited Scotus’s realism)."
+MEISTER_ECKHART,SCHOLASTICISM,帰属,ドミニコ会のスコラ神学を基盤としつつドイツ神秘主義へ展開。,W-566,1300,推定,He developed German mysticism on the basis of Dominican scholastic theology.
+MEISTER_ECKHART,NICHOLAS_OF_CUSA,影響,クザーヌスはエックハルトの否定神学・無限観の著作を精読・注釈し継承。,W-566,1440,推定,"Cusanus closely read and commented on Eckhart’s writings on negative theology and infinity, and inherited them."
+NICHOLAS_OF_CUSA,LEARNED_IGNORANCE,著述,1440年に『知ある無知について』を著述。,W-566,1440,確定,He wrote De Docta Ignorantia in 1440.
+NICHOLAS_OF_CUSA,COINCIDENTIA_OPPOSITORUM,提唱,『知ある無知について』で反対者の一致を提示。,W-566,1440,確定,He presented the coincidence of opposites in De Docta Ignorantia.
+HUMANISM_RENAISSANCE,SCHOLASTICISM,対立,形式論理に偏った後期スコラ学に対し古典文献の直接読解と修辞を対置。,W-566,1350,推定,"Against late scholasticism’s bias toward formal logic, it set direct reading of classical texts and rhetoric."
+MARSILIO_FICINO,HUMANISM_RENAISSANCE,帰属,フィレンツェのプラトン復興を担う代表的ルネサンス人文主義者。,W-566,1462,推定,A representative Renaissance humanist who led the revival of Plato in Florence.
+PLATO,MARSILIO_FICINO,影響,フィチーノがプラトン全集をラテン語訳し西洋に再導入。,W-566,1484,確定,Ficino translated the complete works of Plato into Latin and reintroduced them to the West.
+PICO_DELLA_MIRANDOLA,HUMANISM_RENAISSANCE,帰属,プラトン・アリストテレス・カバラの統合を試みたルネサンス人文主義者。,W-566,1486,確定,"A Renaissance humanist who attempted to integrate Plato, Aristotle and Kabbalah."
+PICO_DELLA_MIRANDOLA,ORATION_DIGNITY_OF_MAN,著述,1486年に『人間の尊厳について』を執筆。,W-566,1486,確定,He wrote the Oration on the Dignity of Man in 1486.
+MARSILIO_FICINO,PICO_DELLA_MIRANDOLA,師弟,フィレンツェでフィチーノに学び新プラトン主義的思考を継承。,W-566,1484,推定,He studied under Ficino in Florence and inherited Neoplatonic thinking.
+MACHIAVELLI,HUMANISM_RENAISSANCE,帰属,古代ローマ史を範とするルネサンス人文主義の政治的展開。,W-566,1513,推定,"A political development of Renaissance humanism, taking ancient Roman history as its model."
+MACHIAVELLI,THE_PRINCE,著述,1513年執筆（1532年刊行）。,W-566,1513,確定,Written in 1513 (published 1532).
+THE_PRINCE,HOBBES,影響,宗教的道徳から政治権力を自立させた現実主義がホッブズの国家論へ接続。,W-566,1651,推定,"Its realism, which made political power independent of religious morality, connects to Hobbes’s theory of the state."
+THE_PRINCE,SPINOZA,影響,スピノザの『政治論』でマキャヴェッリが「最も鋭敏な人物」として参照・継承された。,W-566,1677,確定,"In Spinoza’s Political Treatise, Machiavelli is referred to and inherited as ‘the most acute’ thinker."
+ERASMUS,HUMANISM_RENAISSANCE,帰属,北方ルネサンス・キリスト教人文主義の代表的指導者。,W-566,1500,推定,The leading figure of Northern Renaissance Christian humanism.
+ERASMUS,PRAISE_OF_FOLLY,著述,1509年執筆・1511年刊行。,W-566,1511,確定,"Written in 1509, published in 1511."
+PRAISE_OF_FOLLY,SCHOLASTICISM,批判,スコラ神学者の煩瑣な議論と教会の権威主義を風刺的に批判。,W-566,1511,確定,It satirically criticises the pedantic disputes of scholastic theologians and the authoritarianism of the Church.
+THOMAS_MORE,HUMANISM_RENAISSANCE,帰属,イングランドのキリスト教人文主義者。,W-566,1516,確定,An English Christian humanist.
+THOMAS_MORE,UTOPIA,著述,1516年にラテン語で『ユートピア』を刊行。,W-566,1516,確定,He published Utopia in Latin in 1516.
+ERASMUS,THOMAS_MORE,影響,『痴愚神礼讃』をモアに献呈するなど密接な知的交流から『ユートピア』が生まれた。,W-566,1511,推定,"Utopia arose from close intellectual exchange, including the dedication of In Praise of Folly to More."
+AUGUSTINE,ERASMUS,影響,エラスムスはアウグスティヌスら教父文献の校訂を通じキリスト教人文主義を形成。,W-566,1516,推定,Erasmus formed his Christian humanism through editing Augustine and other Church Fathers.
+NICHOLAS_OF_CUSA,SCHOLASTICISM,批判,矛盾律を絶対視するアリストテレス的スコラ論理の限界を無限領域で指摘（『知ある無知について』、反対者の一致）。,W-566,1440,確定,"In De Docta Ignorantia (the coincidence of opposites), he pointed out the limits, in the realm of the infinite, of Aristotelian scholastic logic that absolutises the law of contradiction."
+PYRRHO,SKEPTICISM,帰属,ピュロン主義懐疑派の創始者。,W-569,-320,推定,Founder of the Pyrrhonian sceptical school.
+PYRRHO,EPOCHE,提唱,判断停止によって心の動揺を絶つ実践を確立。,W-569,-320,推定,He established the practice of cutting off disturbance of mind through suspension of judgement.
+EPOCHE,SKEPTICISM,影響,懐疑主義の中核的方法論。,W-569,-320,推定,The core methodology of scepticism.
+PYRRHO,ATARAXIA,提唱,判断停止の帰結としての心の平静を最高目標とした。,W-569,-320,推定,"He made tranquillity of mind, as the consequence of suspension of judgement, the highest goal."
+EPICURUS,ATARAXIA,提唱,苦痛の欠如と心の平静を快楽の完成と定義。,W-569,-307,推定,He defined the absence of pain and tranquillity of mind as the completion of pleasure.
+ATARAXIA,EPICUREANISM,影響,エピクロス派倫理学の最終目標。,W-569,-307,推定,The final goal of Epicurean ethics.
+ZENO_OF_CITIUM,APATHEIA,提唱,自然に従って生き、情念から自由な不動心を理想とした。,W-569,-301,推定,"He made living according to nature, with a mind free of the passions, the ideal."
+APATHEIA,STOICISM,影響,ストア派の倫理的理想状態。,W-569,-301,推定,The ethical ideal state of Stoicism.
+CHRYSIPPUS,STOICISM,帰属,初期ストア派の第3代学頭として体系を完成。,W-569,-232,推定,"As the third scholarch of the early Stoa, he completed its system."
+CHRYSIPPUS,APATHEIA,影響,情念を誤った判断とみなす知性主義的心理学を洗練。,W-569,-232,推定,He refined the intellectualist psychology that regards the passions as mistaken judgements.
+CICERO,STOICISM,影響,ラテン語著作を通じストア派の義務論・自然法をローマと後世の西洋へ伝達。,W-569,-44,推定,Through his Latin writings he transmitted Stoic doctrines of duty and natural law to Rome and the later West.
+CICERO,NATURAL_LAW,影響,理性に根ざした普遍的な自然法の定式化がグロティウスら近世自然法思想の古典的典拠となった。,W-569,-51,推定,His formulation of a universal natural law grounded in reason became a classical source for early modern natural-law thought such as Grotius’s.
+EPICTETUS,STOICISM,帰属,ローマ帝政期ストア派を代表する実践哲学者。,W-569,100,推定,A practical philosopher representing Stoicism under the Roman Empire.
+EPICTETUS,MARCUS_AURELIUS,影響,『自省録』の中でマルクス・アウレリウスはエピクテトスの言説を直接引用・依拠している。,W-569,175,推定,"In the Meditations, Marcus Aurelius directly quotes and relies on the discourses of Epictetus."
+MARCUS_AURELIUS,MEDITATIONS,著述,遠征中にギリシア語で『自省録』を執筆。,W-569,175,推定,He wrote the Meditations in Greek while on campaign.
+MEDITATIONS,STOICISM,帰属,後期ストア派の代表著作。,W-569,175,推定,A representative work of late Stoicism.
+SENECA,APATHEIA,影響,怒りの克服や生の短さを論じストア派の不動心を実践倫理として展開。,W-569,49,推定,"In writings on anger and the shortness of life, he developed Stoic imperturbability as a practical ethics."
+SEXTUS_EMPIRICUS,SKEPTICISM,帰属,後期ピュロン主義懐疑派の最大の集成者。,W-569,190,推定,The greatest compiler of late Pyrrhonian scepticism.
+SEXTUS_EMPIRICUS,EPOCHE,影響,『ピュロン主義哲学の概要』で判断停止の10の論式を体系化。,W-569,190,推定,In the Outlines of Pyrrhonism he systematised the ten modes of suspension of judgement.
+SEXTUS_EMPIRICUS,DESCARTES,影響,16世紀の再発見を通じて方法的懐疑など近世哲学の問題設定に波及。,W-569,1637,推定,"Through its sixteenth-century rediscovery, it fed into the problem-setting of early modern philosophy, including methodical doubt."
+PLATO,NEOPLATONISM,影響,プラトンのイデア論と善のイデアを流出説的に再体系化。,W-569,244,推定,It re-systematised Plato’s theory of Forms and the Idea of the Good in terms of emanation.
+PLOTINUS,NEOPLATONISM,帰属,新プラトン主義の事実上の創始者。,W-569,244,推定,The de facto founder of Neoplatonism.
+PLOTINUS,THE_ONE,提唱,『エネアデス』で万物の根源「一者」と流出の階層を提示。,W-569,254,推定,In the Enneads he presented the One as the source of all things and the hierarchy of emanation.
+NEOPLATONISM,AUGUSTINE,影響,アウグスティヌスはプロティノスら「プラトン派の書物」を読んで回心への決定的な思想的転機を得た。,W-569,386,確定,"Reading the ‘books of the Platonists’, including Plotinus, gave Augustine the decisive intellectual turn toward his conversion."
