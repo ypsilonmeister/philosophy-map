@@ -6,6 +6,7 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '影響']; // 系譜の道でたどる辺の種別
 export const CROSS_MAP_LINKS = {
+  'PYTHAGORAS': { map: 'music-map', node: 'PYTHAGORAS' },
   'AL_FARABI': { map: 'music-map', node: 'AL_FARABI' },
   'TABULA_RASA': { map: 'music-map', node: 'TABULA_RASA' },
   'MOTOORI_NORINAGA': { map: 'linguistics-map', node: 'MOTOORI_NORINAGA' },
