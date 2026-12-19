@@ -381,3 +381,24 @@ HEIDEGGER,FUDO,影響,『風土』は1927年刊の『存在と時間』に示唆
 DAI_ZHEN,MENGZI_ZIYI_SHUZHENG,著述,晩年の主著,W-477,1777,推定,His late masterwork.
 MENCIUS,MENGZI_ZIYI_SHUZHENG,影響,『孟子』に対する訓詁という体裁をとる,W-477,1777,確定,It takes the form of a philological commentary on the Mencius.
 THE_SOCIAL_CONTRACT,MINYAKU_YAKUGE,影響,ルソー『社会契約論』を中江兆民が漢文に訳したものが『民約訳解』（1882年刊）。原典から訳書への影響として結ぶ。,W-477,1882,確定,Min'yaku Yakuge (1882) is Nakae Chōmin's Classical Chinese translation of Rousseau's Social Contract; linked as influence from the original to the translation.
+SCHOPENHAUER,WORLD_AS_WILL,著述,初版は1818年末刊行（標題年1819）。刊年は1818に統一した,W-567,1818,推定,First published at the end of 1818 (title page 1819); the year is unified as 1818.
+SCHOPENHAUER,SCHOPENHAUER_WILL,提唱,著作第2巻で表象の背後の意志を論じる,W-567,1818,推定,Book II of the work argues for the Will behind representation.
+CRITIQUE_OF_PURE_REASON,WORLD_AS_WILL,影響,付録がカント哲学を直接検討。物自体を受け継ぐが、意志との同定は独自,W-567,1818,推定,"The appendix directly examines Kant; the thing-in-itself is taken up, but its identification with Will is original."
+UPANISHADS,WORLD_AS_WILL,影響,ラテン語訳 Oupnek’hat を介した受容。序文でウパニシャッドへの親近性を述べ、本文でも参照。意志の形而上学全体の起源とはしない,W-567,1818,推定,Received through the Latin Oupnek’hat; affinity is stated in the preface and the text refers to it. Not claimed as the origin of the whole metaphysics of Will.
+BENTHAM,BENTHAM_IPML,著述,本人の初刊,W-567,1789,確定,His own first publication.
+BENTHAM_IPML,UTILITARIANISM,影響,第1章が効用の原理を定式化。既存の功利主義ノード（1863）はミルの刊年に由来し、学説の始まりとはしない,W-567,1789,確定,"Chapter I formulates the principle of utility. The existing utilitarianism node (1863) dates from Mill’s publication, not the doctrine’s beginning."
+COMTE,COMTE_COURS,著述,講義の刊行,W-567,1830,確定,Publication of the lectures.
+COMTE,COMTEAN_POSITIVISM,提唱,科学の序列・三段階の法則を体系化,W-567,1830,推定,He systematised the hierarchy of the sciences and the law of three stages.
+COMTE_COURS,COMTEAN_POSITIVISM,帰属,初期実証哲学の主要な刊行物であり、コントの実証主義の代表作,W-567,1830,確定,The main publication of early positive philosophy and the representative work of Comtean positivism.
+MILL,MILL_COMTE_POSITIVISM,著述,本人の著作,W-567,1865,確定,Mill’s own work.
+MILL_COMTE_POSITIVISM,COMTEAN_POSITIVISM,批判,前半と後半を分け、後期の人類教・社会統制に異論。実証哲学全体への拒否ではない,W-567,1865,確定,"It separates the early and later Comte, objecting to the religion of humanity and social control; not a rejection of positive philosophy as a whole."
+SPENCER,SPENCER_FIRST_PRINCIPLES,著述,総合哲学の出発巻,W-567,1862,確定,The starting volume of the Synthetic Philosophy.
+SPENCER,SPENCER_DATA_ETHICS,著述,総合哲学の倫理学部分の先行刊行,W-567,1879,確定,"The ethics part of the Synthetic Philosophy, published in advance."
+UTILITARIANISM,SPENCER_DATA_ETHICS,影響,幸福を究極の目的としつつ行為規則を進化論的に組み立てる独自の功利的倫理。ベンサムと同一視しない,W-567,1879,確定,A distinctive utilitarian ethics taking happiness as the ultimate end while grounding rules of conduct evolutionarily; not to be identified with Bentham.
+GANDHI,HIND_SWARAJ,著述,1909年執筆・原作刊行,W-567,1909,確定,Written and first published in 1909.
+TAGORE,TAGORE_SADHANA,著述,英語で刊行された講話集,W-567,1913,確定,A lecture collection published in English.
+UPANISHADS,TAGORE_SADHANA,影響,序・第1章でウパニシャッドを明示し、人間と自然の関係を解釈する,W-567,1913,確定,The preface and first chapter explicitly cite the Upanishads in interpreting the relation of humanity and nature.
+AMBEDKAR,ANNIHILATION_CASTE,著述,刊行された未実施講演,W-567,1936,確定,"An undelivered lecture, published."
+AMBEDKAR,BUDDHA_AND_DHAMMA,著述,死後刊,W-567,1957,確定,Published posthumously.
+BUDDHA,BUDDHA_AND_DHAMMA,影響,ブッダの生涯と教説を典拠に再構成。直接伝授を主張しない,W-567,1957,確定,A reconstruction based on the Buddha’s life and teachings; no claim of direct transmission.
+GANDHI,ANNIHILATION_CASTE,批判,1936年 Harijan で同書を論評。人物間ではなく、人物から批判対象の著作へ接続,W-567,1936,確定,"Gandhi reviewed the work in Harijan in 1936; the line runs from the person to the criticised work, not person to person."
