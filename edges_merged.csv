@@ -117,8 +117,8 @@ ANSELM,SCHOLASTICISM,帰属,初期スコラ学の父・代表者,W-457,1080,推�
 ARISTOTLE,AL_FARABI,影響,アル＝ファーラービーは『アリストテレスの哲学』等で、その継承・注解を明示した,W-457,920,推定,Al-Farabi made his inheritance of and commentary on Aristotle explicit in works such as The Philosophy of Aristotle.
 AL_FARABI,AVICENNA,影響,イブン・スィーナーは自伝で、ファーラービーの『形而上学の目的』を読んで初めてアリストテレス『形而上学』を理解できたと証言した,W-457,1000,推定,"In his autobiography, Avicenna testifies that only after reading al-Farabi's Aims of the Metaphysics could he understand Aristotle's Metaphysics."
 METAPHYSICS,AVICENNA,影響,『治癒の書』の形而上学はアリストテレス『形而上学』の体系的再構築,W-457,1020,確定,The metaphysics of The Book of Healing is a systematic reconstruction of Aristotle's Metaphysics.
-AL_GHAZALI,AVICENNA,批判,ガザーリーは『哲学者の自己矛盾』でファーラービーとイブン・スィーナーの20命題を名指しで批判した（提案は逆向きだったため、根拠の主語に合わせて修正。RECONCILIATION §2）,W-457,1095,確定,"In The Incoherence of the Philosophers, al-Ghazali criticized twenty theses of al-Farabi and Avicenna by name (the proposal had the direction reversed; corrected to match the basis, RECONCILIATION §2)."
-AVERROES,AL_GHAZALI,批判,イブン・ルシュドは『矛盾の矛盾』でガザーリーの哲学批判に逐一反論した（提案は逆向きだったため、根拠の主語に合わせて修正。RECONCILIATION §2）,W-457,1180,確定,"In The Incoherence of the Incoherence, Averroes rebutted al-Ghazali's critique of philosophy point by point (the proposal had the direction reversed; corrected to match the basis, RECONCILIATION §2)."
+AL_GHAZALI,AVICENNA,批判,ガザーリーは『哲学者の自己矛盾』でファーラービーとイブン・スィーナーの20命題を名指しで批判した,W-457,1095,確定,"In The Incoherence of the Philosophers, al-Ghazali criticized twenty theses of al-Farabi and Avicenna by name."
+AVERROES,AL_GHAZALI,批判,イブン・ルシュドは『矛盾の矛盾』でガザーリーの哲学批判に逐一反論した,W-457,1180,確定,"In The Incoherence of the Incoherence, Averroes rebutted al-Ghazali's critique of philosophy point by point."
 METAPHYSICS,AVERROES,影響,イブン・ルシュドの『アリストテレス大注解』は『形而上学』の逐語注解,W-457,1185,確定,Averroes' Long Commentary is a word-by-word commentary on the Metaphysics.
 AVERROES,AQUINAS,影響,アクィナスは『神学大全』『対異教徒大全』等で「注解者（アヴェロエス）」として多数引用・参照した（一部批判しつつ受容）,W-457,1265,推定,"Aquinas cites and refers to 'the Commentator (Averroes)' extensively in the Summa Theologica, the Summa contra Gentiles, and elsewhere, receiving him while also criticizing him in part."
 AVICENNA,AQUINAS,影響,アクィナスの「存在と本質の区別」はアヴィセンナから決定的な影響を受けた（『存在者と本質について』で明示的に引用）,W-457,1255,推定,"Aquinas's distinction of existence and essence was decisively influenced by Avicenna, whom he cites explicitly in On Being and Essence."
@@ -165,7 +165,7 @@ WILLIAM_JAMES,PRAGMATISM_JAMES,著述,講義を単行本として刊行した年
 HOW_TO_MAKE_OUR_IDEAS_CLEAR,PRAGMATISM_JAMES,影響,ジェイムズは第2講で、パースの原論文とその格率を明記した,W-458,1907,確定,"In Lecture II, James explicitly names Peirce's paper and its maxim."
 DEWEY,PRAGMATISM,帰属,ジェイムズは第2講で、デューイを実用主義的な真理論の論者として名指しした,W-458,1907,確定,"In Lecture II, James names Dewey as a proponent of the pragmatic theory of truth."
 NAGARJUNA,MMK,著述,ナーガールジュナの主著,W-459,200,推定,Nagarjuna's masterwork.
-MMK,SUNYATA,影響,『中論』は空を論証の形で確立した書。種別は系譜（概念→概念）の条件に合わないため影響で代用（RECONCILIATION §2）,W-459,200,推定,"The Mūlamadhyamakakārikā established emptiness in the form of argument; since the type 'genealogy' does not cover work-to-concept, 'influence' is used instead (RECONCILIATION §2)."
+MMK,SUNYATA,影響,『中論』は空を論証の形で確立した書。,W-459,200,推定,The Mūlamadhyamakakārikā established emptiness in the form of argument.
 NAGARJUNA,MADHYAMAKA,提唱,中観派の祖とされる,W-459,200,推定,Regarded as the founder of Madhyamaka.
 NAGARJUNA,MAHAYANA,帰属,大乗仏教の代表的論師,W-459,200,推定,A representative master of Mahayana.
 MAHAYANA,MADHYAMAKA,系譜,インド大乗の二大学派の一つ,W-459,200,推定,One of the two great schools of Indian Mahayana.
@@ -184,8 +184,8 @@ MADHYAMAKA,TIANTAI,系譜,天台宗は龍樹を高祖として系譜に置く,W-
 MOHE_ZHIGUAN,TIANTAI,帰属,天台三大部の一つ,W-459,594,確定,One of the three great Tiantai works.
 XUANZANG,CHENG_WEISHI_LUN,著述,玄奘が護法の説を軸に諸注釈を合糅して訳・編纂した,W-459,659,確定,"Translated and compiled by Xuanzang, weaving together the several commentaries with Dharmapāla's as the axis."
 XUANZANG,KUIJI,師弟,窺基は玄奘の訳場で学んだ高弟,W-459,655,推定,Kuiji was the leading disciple who studied in Xuanzang's translation bureau.
-KUIJI,FAXIANG,提唱,法相宗の祖とされる,W-459,660,推定,Regarded as the founder of Faxiang.
-YOGACARA,FAXIANG,系譜,玄奘が伝えた唯識が中国で法相宗となった,W-459,660,推定,The Yogācāra that Xuanzang transmitted became the Faxiang school in China.
+KUIJI,FAXIANG,提唱,法相宗の祖とされる,W-459,659,推定,Regarded as the founder of Faxiang.
+YOGACARA,FAXIANG,系譜,玄奘が伝えた唯識が中国で法相宗となった,W-459,659,推定,The Yogācāra that Xuanzang transmitted became the Faxiang school in China.
 CHENG_WEISHI_LUN,FAXIANG,帰属,法相宗の根本論書,W-459,659,確定,The foundational treatise of Faxiang.
 TRIMSIKA,CHENG_WEISHI_LUN,影響,『成唯識論』は『唯識三十頌』の注釈書,W-459,659,確定,The Cheng Weishi Lun is a commentary on the Triṃśikā.
 ZHIYAN,FAZANG,師弟,法蔵は智儼に師事した,W-459,663,推定,Fazang studied under Zhiyan.
@@ -214,7 +214,7 @@ TAIJITU_SHUO,LI_QI,影響,朱子は『太極図説解』（1173）で太極を�
 XING_JI_LI,LI_QI,系譜,理気論は性即理を宇宙論へ広げたもの,W-459,1200,推定,The theory of li and qi widened 'nature is principle' into a cosmology.
 ZHU_XI,JINSILU,著述,呂祖謙との共編,W-459,1175,確定,Co-compiled with Lü Zuqian.
 ZHU_XI,SISHU_JIZHU,著述,朱子の主著,W-459,1190,確定,Zhu Xi's masterwork.
-ANALECTS,SISHU_JIZHU,影響,『四書章句集注』は『論語』を含む四書への朱子の注釈。向きは原典→注釈書に直した（RECONCILIATION §2）,W-459,1190,確定,The Collected Commentaries on the Four Books is Zhu Xi's commentary on the Four Books including the Analects; the direction has been set from classic to commentary (RECONCILIATION §2).
+ANALECTS,SISHU_JIZHU,影響,『四書章句集注』は『論語』を含む四書への朱子の注釈。,W-459,1190,確定,The Collected Commentaries on the Four Books is Zhu Xi's commentary on the Four Books including the Analects.
 LU_JIUYUAN,XIN_JI_LI,提唱,「心即理」は陸九淵の主張,W-459,1175,推定,'The mind is principle' is Lu Jiuyuan's claim.
 LU_JIUYUAN,LU_WANG,提唱,陸王学の源,W-459,1175,推定,The source of the Lu–Wang school.
 WANG_YANGMING,LU_WANG,帰属,陽明学の祖,W-459,1508,推定,Founder of the Yangming school.
@@ -240,7 +240,7 @@ ITO_JINSAI,GOMO_JIGI,著述,仁斎の主著,W-459,1683,推定,Jinsai's masterwor
 ITO_JINSAI,CHENG_ZHU,批判,『語孟字義』で宋儒の「理」中心の解釈を退けた,W-459,1683,推定,"In the Meanings of Terms in the Analects and Mencius, he rejected the Song Confucians' principle-centered interpretation."
 ANALECTS,ITO_JINSAI,影響,仁斎は『論語』を「最上至極宇宙第一の書」と呼んだ（『論語古義』総論）,W-459,1683,推定,"Jinsai called the Analects 'the supreme, ultimate, first book of the universe' (General Introduction to the Ancient Meanings of the Analects)."
 MENCIUS,ITO_JINSAI,影響,仁斎は『孟子』を『論語』の義疏として重んじ、『孟子古義』を著した,W-459,1683,推定,Jinsai prized the Mencius as a subcommentary on the Analects and wrote the Ancient Meanings of the Mencius.
-CONFUCIANISM,KOGIGAKU,系譜,古義学は儒学の内部から生まれた一派。向きと種別は学派→学派の系譜に直した（RECONCILIATION §2）,W-459,1662,推定,Ancient Meaning learning arose from within Confucian learning; direction and type have been set as a school-to-school genealogy (RECONCILIATION §2).
+CONFUCIANISM,KOGIGAKU,系譜,古義学は儒学の内部から生まれた一派。,W-459,1662,推定,Ancient Meaning learning arose from within Confucian learning.
 OGYU_SORAI,KOBUNJIGAKU,提唱,古文辞学の創始者,W-459,1717,推定,Founder of Ancient Phraseology learning.
 OGYU_SORAI,BENDO,著述,徂徠の主著,W-459,1717,推定,Sorai's masterwork.
 OGYU_SORAI,ITO_JINSAI,批判,『蘐園随筆』（1714）で仁斎の説を批判した,W-459,1714,確定,"In the Ken'en zuishitsu (1714), he criticized Jinsai's doctrines."
@@ -258,7 +258,7 @@ VEDANTA,ADVAITA_VEDANTA,系譜,ヴェーダーンタ学派内部の諸解釈か�
 BRAHMAN_ATMAN,ADVAITA_VEDANTA,影響,梵我一如の思想を徹底した一元論へと理論化したのが不二一元論である。,W-474,750,推定,Advaita Vedanta systematized the Upanishadic Brahman-Atman identity into strict non-dualism.
 ADVAITA_VEDANTA,MAYA_CONCEPT,影響,不二一元論はブラフマン唯一実在のもとで多様な世界の現れを説明するためマーヤー概念を展開した。,W-474,750,推定,Advaita Vedanta elaborated the concept of Maya to account for empirical multiplicity.
 ADVAITA_VEDANTA,SUNYATA,批判,不二一元論（シャンカラの『ブラフマ・スートラ註解』等）は中観派の空を存在根拠を欠く虚無説として批判した。,W-474,750,推定,Advaita Vedanta criticized Madhyamaka Sunyata as nihilistic for denying an ontological ground.
-NAGARJUNA,NYAYA,批判,ナーガールジュナは『廻諍論』においてニヤーヤ学派の認識手段（プラマーナ）論を論理的に批判した。,W-474,150,推定,Nagarjuna criticized the Nyaya theory of valid epistemic means (pramana) in the Vigrahavyavartani.
+NAGARJUNA,NYAYA,批判,ナーガールジュナは『廻諍論』においてニヤーヤ学派の認識手段（プラマーナ）論を論理的に批判した。,W-474,200,推定,Nagarjuna criticized the Nyaya theory of valid epistemic means (pramana) in the Vigrahavyavartani.
 VAISHESHIKA,NYAYA,影響,ヴァイシェーシカ学派の存在論・カテゴリー論が姉妹学派ニヤーヤ学派に統合・影響を与えた。,W-474,300,推定,Vaisheshika ontology and categories were integrated into the allied Nyaya tradition.
 SAMKHYA,PURUSHA_PRAKRITI,影響,サーンキヤ学派が世界構成の二原理としてプルシャとプラクリティの体系を確立した。,W-474,-400,推定,The Samkhya school formulated the dualist framework of Purusha and Prakriti.
 PRATITYA_SAMUTPADA,PURUSHA_PRAKRITI,対立,諸法が因縁によって生起し固定実体を持たないとする縁起説と、恒常なプルシャ・プラクリティを置く二元論が対置される。,W-474,-400,推定,Dependent origination (Pratityasamutpada) stands opposed to the eternal dualism of Purusha and Prakriti.
@@ -460,7 +460,7 @@ KATO_HIROYUKI,MEIROKUSHA,帰属,「初め明六社の一員として『真政大
 KATO_HIROYUKI,JINKEN_SHINSETSU,著述,加藤弘之著、1882年10月刊（コトバンク：山川日本史小辞典「人権新説」）,W-568,1882,確定,"Written by Katō Hiroyuki, published October 1882 (Kotobank: Jinken Shinsetsu)."
 JINKEN_SHINSETSU,TENPU_JINKEN,批判,自著『真政大意』『国体新論』を絶版にしたうえで天賦人権説を妄想と批判（コトバンク：山川日本史小辞典「人権新説」）,W-568,1882,確定,"Having withdrawn his own Shinsei Daii and Kokutai Shinron from print, he criticised the doctrine of natural rights as a delusion (Kotobank: Jinken Shinsetsu)."
 ROUSSEAU,TENPU_JINKEN,影響,「ルソーやミルをはじめとする…啓蒙思想家…によって主張され、明治維新後日本に紹介」（コトバンク：デジタル大辞泉「天賦人権論」）,W-568,1870,推定,"'Advocated by enlightenment thinkers including Rousseau and Mill, and introduced to Japan after the Meiji Restoration' (Kotobank: Tenpu Jinken)."
-MILL,TENPU_JINKEN,影響,同上（デジタル大辞泉「天賦人権論」がルソーと並べてミルを名指し）,W-568,1870,推定,Same source: the Daijisen entry on Tenpu Jinken names Mill alongside Rousseau.
+MILL,TENPU_JINKEN,影響,「ルソーやミルをはじめとする…啓蒙思想家…によって主張され、明治維新後日本に紹介」とされ、ミルも名指しされている（コトバンク：デジタル大辞泉「天賦人権論」）,W-568,1870,推定,"The entry names Mill among its advocates: 'Advocated by enlightenment thinkers including Rousseau and Mill, and introduced to Japan after the Meiji Restoration' (Kotobank: Tenpu Jinken)."
 NAKAE_CHOMIN,SANSUIJIN_KEIRIN_MONDO,著述,中江兆民著、1887年集成社刊（コトバンク：世界大百科「三酔人経綸問答」）,W-568,1887,確定,"Written by Nakae Chōmin, published by Shūseisha in 1887 (Kotobank: Sansuijin Keirin Mondō)."
 FUKUZAWA_YUKICHI,BUNMEIRON_NO_GAIRYAKU,著述,福沢諭吉の著書、6巻、1875年刊（コトバンク：デジタル大辞泉「文明論之概略」）,W-568,1875,確定,"A work by Fukuzawa Yukichi in six volumes, published 1875 (Kotobank: Bunmeiron no Gairyaku)."
 BUNMEIRON_NO_GAIRYAKU,CONFUCIANISM,批判,「儒教主義を徹底的に批判し、西洋思想のもつ精神の独立と科学の重要性を認識しながら、文明とは何か…を論述」（コトバンク「文明論之概略」）,W-568,1875,確定,"'It thoroughly criticises Confucianism and, recognising the independence of spirit and the importance of science in Western thought, expounds what civilisation is' (Kotobank: Bunmeiron no Gairyaku)."
@@ -485,4 +485,4 @@ MARX,HIROMATSU_WATARU,影響,マルクス『ドイツ・イデオロギー』の
 HIROMATSU_WATARU,KYODO_SHUKAN,著述,『世界の共同主観的存在構造』（1972）（コトバンク：日本大百科「廣松渉」）,W-568,1972,確定,Sekai no Kyōdō Shukanteki Sonzai Kōzō (1972) (Kotobank: Hiromatsu Wataru).
 OMORI_SHOZO,MONO_TO_KOKORO,著述,『物と心』（1976）、「立ち現われ一元論」を提唱した時期の論考（コトバンク：日本大百科「大森荘蔵」）,W-568,1976,確定,"Mono to Kokoro (1976), essays from the period when he proposed his 'monism of emergence' (Kotobank: Ōmori Shōzō)."
 WITTGENSTEIN,OMORI_SHOZO,影響,1950〜60年代末に「バークリー、ヒューム、ウィットゲンシュタインの議論を基に考察を重ね」た（コトバンク：日本大百科「大森荘蔵」）。年は論集『言語・知覚・世界』（1971）,W-568,1971,推定,"From the 1950s to the late 1960s he 'built his investigations on the arguments of Berkeley, Hume and Wittgenstein' (Kotobank: Ōmori Shōzō). Year from his essay collection Language, Perception, World (1971)."
-HUME,OMORI_SHOZO,影響,同上（日本大百科「大森荘蔵」）,W-568,1971,推定,Same source (Nipponica: Ōmori Shōzō).
+HUME,OMORI_SHOZO,影響,1950〜60年代末に大森は「バークリー、ヒューム、ウィットゲンシュタインの議論を基に考察を重ね」たとされ、ヒュームはその考察の基盤の一つ（コトバンク：日本大百科「大森荘蔵」）。年は論集『言語・知覚・世界』（1971）,W-568,1971,推定,"From the 1950s to the late 1960s Omori 'built his investigations on the arguments of Berkeley, Hume and Wittgenstein' (Kotobank: Omori Shozo); Hume was one of those foundations. Year from his essay collection Language, Perception, World (1971)."
