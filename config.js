@@ -4,6 +4,7 @@ export const PLAY_STEP = 25; // 約2600年の幅に合わせた歩幅
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
 // 地図側 UI CSS 上書き: UI の色を問いの灯火（琥珀・金）に寄せる（Issue #49）
 export const UI_CSS = 'ui.css';
+export const LINEAGE_TYPES = ['系譜', '師弟', '影響']; // 系譜の道でたどる辺の種別
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '帰属'; // ガイド表示で文字色を落とす種別
 
