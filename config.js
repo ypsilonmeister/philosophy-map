@@ -5,6 +5,16 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 // 地図側 UI CSS 上書き: UI の色を問いの灯火（琥珀・金）に寄せる（Issue #49）
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '影響']; // 系譜の道でたどる辺の種別
+export const CROSS_MAP_LINKS = {
+  'AL_FARABI': { map: 'music-map', node: 'AL_FARABI' },
+  'TABULA_RASA': { map: 'music-map', node: 'TABULA_RASA' },
+  'MOTOORI_NORINAGA': { map: 'linguistics-map', node: 'MOTOORI_NORINAGA' },
+  'KOJIKIDEN': { map: 'linguistics-map', node: 'KOJIKIDEN' },
+};
+export const CROSS_MAP_NAMES = {
+  'linguistics-map': { ja: '言語学の関連地図', en: 'Map of Linguistics' },
+  'music-map': { ja: '音楽の関連地図', en: 'Map of Music' },
+};
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '帰属'; // ガイド表示で文字色を落とす種別
 
