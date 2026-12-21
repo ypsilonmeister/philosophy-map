@@ -11,10 +11,12 @@ export const CROSS_MAP_LINKS = {
   'TABULA_RASA': { map: 'music-map', node: 'TABULA_RASA' },
   'MOTOORI_NORINAGA': { map: 'linguistics-map', node: 'MOTOORI_NORINAGA' },
   'KOJIKIDEN': { map: 'linguistics-map', node: 'KOJIKIDEN' },
+  'MONO_TO_KOKORO': { map: 'ai-map', node: 'TURING_TEST_1950' },
 };
 export const CROSS_MAP_NAMES = {
   'linguistics-map': { ja: '言語学の関連地図', en: 'Map of Linguistics' },
   'music-map': { ja: '音楽の関連地図', en: 'Map of Music' },
+  'ai-map': { ja: 'AIの関連地図', en: 'Map of AI' },
 };
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '帰属'; // ガイド表示で文字色を落とす種別
