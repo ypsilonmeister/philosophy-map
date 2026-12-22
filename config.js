@@ -5,6 +5,17 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 // 地図側 UI CSS 上書き: UI の色を問いの灯火（琥珀・金）に寄せる（Issue #49）
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '影響']; // 系譜の道でたどる辺の種別
+// ノード種別ごとの形状（map-engine Issue #27）。種別は名前末尾の（種別）から読む。全347ノードに接尾辞があることを確認済み
+export const TYPE_SHAPES = {
+  '人物': { shape: 'sphere', ja: '人物', en: 'Person' },
+  '著作': { shape: 'plate', ja: '著作', en: 'Work' },
+  '概念': { shape: 'octahedron', ja: '概念', en: 'Concept' },
+  '学派': { shape: 'ring', ja: '学派', en: 'School' },
+};
+export const NODE_TYPE_OF = node => {
+  const m = /（(人物|著作|概念|学派)）$/.exec(node.name || '');
+  return m ? m[1] : null;
+};
 export const CROSS_MAP_LINKS = {
   'PYTHAGORAS': { map: 'music-map', node: 'PYTHAGORAS' },
   'AL_FARABI': { map: 'music-map', node: 'AL_FARABI' },
